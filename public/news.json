@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 Turbo with Native Multimodal Reasoning Across Text, Image, Audio, and Video",
-      "summary": "OpenAI released GPT-5 Turbo, featuring deeply integrated multimodal reasoning that processes text, images, audio, and video within a single unified architecture rather than through adapter modules. Benchmarks show a 38% improvement on complex multi-step reasoning tasks over its predecessor, with significantly reduced hallucination rates. The model also introduces a 1M-token context window as the default tier for API users.",
+      "title": "OpenAI Launches GPT-5 Turbo with Native Multimodal Reasoning Across Code, Image, and Audio",
+      "summary": "OpenAI released GPT-5 Turbo, featuring deeply integrated multimodal reasoning that can jointly process code repositories, visual diagrams, and spoken instructions in a single inference pass. Benchmarks show a 38% improvement on SWE-Bench over GPT-5 base, with dramatically reduced hallucination rates on long-context technical tasks. The model is available via API with a 1M-token context window at reduced pricing compared to previous GPT-5 tiers.",
       "source": "The Verge",
-      "url": "https://www.theverge.com",
-      "category": "AI",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
-      "summary": "DeepMind announced that Gemini Ultra 2 scored a gold-medal equivalent on a curated set of International Mathematical Olympiad problems, marking the first time an AI system has consistently matched top human competitors in formal mathematical reasoning. The system uses a novel chain-of-verification approach that self-audits proof steps, reducing logical errors by over 60%. This has significant implications for automated theorem proving and formal verification in software engineering.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
+      "url": "https://www.theverge.com/ai",
       "category": "AI",
       "date": "2026-11-25"
     },
     {
-      "id": "3",
-      "title": "Tesla Optimus Gen 3 Enters Limited Deployment in Amazon Fulfillment Centers",
-      "summary": "Tesla's third-generation Optimus humanoid robot has begun a pilot deployment across three Amazon fulfillment centers in Texas and Tennessee, handling bin-picking, packing, and palletizing tasks. The robots leverage on-device vision-language models for zero-shot object manipulation, reportedly achieving 94% grasp success rates on previously unseen items. The partnership signals an acceleration of humanoid robotics in logistics, with both companies projecting scaled deployment by mid-2027.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-11-20"
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
+      "summary": "DeepMind announced Gemini Ultra 2, which scored a gold-medal equivalent on the 2026 International Mathematical Olympiad problem set, solving 5 out of 6 problems with fully rigorous proofs. The system uses a novel chain-of-verification architecture that cross-checks intermediate reasoning steps against a formal proof assistant. This marks the first time an AI system has matched top human competitors on fresh, unseen competition problems without specialized fine-tuning.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-11-22"
     },
     {
-      "id": "4",
-      "title": "Boston Dynamics Atlas Now Performs Autonomous Construction Site Inspections",
-      "summary": "Boston Dynamics has deployed its electric Atlas humanoid robot for fully autonomous structural inspections on active construction sites in partnership with Skanska. The robot navigates unstructured terrain, climbs ladders, and uses LiDAR plus onboard vision models to generate real-time 3D defect maps compared against BIM models. Early results show a 5x speedup in inspection cycles and detection of structural deviations as small as 2mm.",
+      "id": "3",
+      "title": "Boston Dynamics Unveils Atlas Gen-3 with Dexterous Manipulation for Warehouse Operations",
+      "summary": "Boston Dynamics demonstrated the third-generation Atlas humanoid robot featuring new five-fingered hands with 22 degrees of freedom and tactile sensing at each fingertip. The robot successfully performed mixed-SKU warehouse picking at rates competitive with human workers in live demos at a DHL facility. The company announced commercial pilot programs starting Q1 2027 with pricing under a robotics-as-a-service model.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
       "category": "Robotics",
-      "date": "2026-11-18"
-    },
-    {
-      "id": "5",
-      "title": "Meta Releases Open-Source Llama 4 with 400B Parameters Under Permissive License",
-      "summary": "Meta released Llama 4, a 400-billion-parameter open-weight model available under a revised permissive license allowing commercial use without revenue thresholds. The model introduces a mixture-of-experts architecture with 16 active experts per forward pass, delivering performance competitive with GPT-5 on coding and reasoning benchmarks while running efficiently on 4-node GPU clusters. The release includes fine-tuning tooling optimized for enterprise retrieval-augmented generation pipelines.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com",
-      "category": "AI",
       "date": "2026-11-26"
     },
     {
-      "id": "6",
-      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC announced it has commenced high-volume manufacturing on its N1.4 process node at its Kaohsiung fab, roughly two months ahead of the originally projected timeline. The node delivers a 20% performance uplift and 30% power reduction compared to N2, enabled by next-generation gate-all-around nanosheet transistors with backside power delivery. Apple and NVIDIA are confirmed as launch customers, with chips expected in consumer products by Q3 2027.",
-      "source": "AnandTech",
-      "url": "https://www.anandtech.com",
-      "category": "Innovation",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "7",
-      "title": "Neuralink Receives FDA Approval for Expanded Brain-Computer Interface Trials Targeting Spinal Cord Injuries",
-      "summary": "The FDA has granted Neuralink approval to expand its N2 brain-computer interface clinical trials to include patients with spinal cord injuries, beyond the initial cohort of ALS and paralysis patients. The expanded trial will evaluate bidirectional neural signaling — not only reading motor intent but also delivering sensory feedback to cortical regions. Early pilot data showed participants regaining partial fine motor control of robotic limbs with latency under 10 milliseconds.",
-      "source": "STAT News",
-      "url": "https://www.statnews.com",
-      "category": "Innovation",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "8",
-      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Manufacturing",
-      "summary": "Figure AI closed a $1.5 billion Series C round led by Microsoft and Bezos Expeditions, valuing the company at $12 billion. The funding will be used to build a dedicated humanoid robot manufacturing facility in South Carolina targeting annual production of 10,000 units by 2028. Figure's latest Figure 03 platform integrates a custom vision-language-action model co-developed with OpenAI that enables the robot to follow complex natural language task instructions in warehouse and retail environments.",
+      "id": "4",
+      "title": "Figure AI and BMW Expand Humanoid Robot Deployment to Five Manufacturing Plants",
+      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robot deployment across five BMW manufacturing facilities in the US and Germany, scaling from 50 to over 400 units. The robots handle complex sub-assembly tasks including wire harness routing and connector insertion, guided by a vision-language-action model trained on factory-specific data. BMW reported a 23% throughput improvement on lines where the robots operate alongside human workers.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com",
       "category": "Robotics",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "5",
+      "title": "Anthropic Introduces Constitutional AI Oversight Framework Adopted by EU AI Office",
+      "summary": "Anthropic published a comprehensive Constitutional AI oversight framework that provides auditable, interpretable constraints on AI system behavior, and the EU AI Office announced its adoption as a reference standard for high-risk AI compliance under the AI Act. The framework includes automated red-teaming pipelines and real-time monitoring dashboards for deployed models. Industry observers note this positions Anthropic's safety methodology as a de facto regulatory template for foundation model governance.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com",
+      "category": "AI",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "6",
+      "title": "TSMC Begins Volume Production of 1.4nm Gate-All-Around Chips at Arizona Fab",
+      "summary": "TSMC confirmed the start of volume production on its N1.4 process node using gate-all-around transistor architecture at its Arizona Fab 2 facility, marking the first sub-2nm manufacturing on US soil. The node delivers a 20% performance gain and 30% power reduction over N2, with Apple and Nvidia confirmed as launch customers. The milestone reshapes geopolitical dynamics in semiconductor supply chains and is expected to accelerate next-generation AI accelerator timelines.",
+      "source": "AnandTech",
+      "url": "https://www.anandtech.com",
+      "category": "Innovation",
       "date": "2026-11-21"
+    },
+    {
+      "id": "7",
+      "title": "Neuralink Receives FDA Clearance for Second-Generation Brain-Computer Interface with 4,096 Electrodes",
+      "summary": "Neuralink received FDA clearance for its N2 implant featuring 4,096 electrodes—a 4x increase over its first-generation device—enabling higher-bandwidth bidirectional neural communication. Early clinical trial participants demonstrated real-time cursor control and text generation at speeds approaching 60 words per minute, rivaling natural typing rates. The approval covers expanded indications including ALS and spinal cord injury, with Neuralink planning to scale implantation procedures to 50 patients in 2027.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com",
+      "category": "Innovation",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "8",
+      "title": "Toyota Research Institute Demonstrates Autonomous Robotic Kitchen That Learns New Recipes from Video",
+      "summary": "Toyota Research Institute unveiled a fully autonomous kitchen system where a dual-arm mobile manipulator learns to prepare new dishes by watching a single YouTube cooking video, leveraging a vision-language-action model for task decomposition and manipulation planning. The system generalized across 150 recipes with an 85% first-attempt success rate on previously unseen dishes. TRI plans to integrate the technology into its elder-care robotics platform targeting Japan's aging population.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com",
+      "category": "Robotics",
+      "date": "2026-11-23"
     }
   ]
 }
