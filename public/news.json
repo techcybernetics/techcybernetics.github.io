@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 Turbo with Native Multimodal Reasoning Across Text, Image, Audio, and Video",
-      "summary": "OpenAI released GPT-5 Turbo, featuring deeply integrated multimodal reasoning that can jointly process text, images, audio, and video in a single inference pass rather than relying on separate encoder pipelines. Benchmarks show a 38% improvement on complex cross-modal reasoning tasks over GPT-4o. The model also introduces a 1M-token effective context window using a new sparse attention mechanism that significantly reduces compute costs at scale.",
+      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
+      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring significantly improved chain-of-thought reasoning, native image and audio generation, and a 1M-token context window. Benchmarks show substantial gains on PhD-level science questions and complex multi-step coding tasks, narrowing the gap between AI assistants and domain experts in several fields.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
       "category": "AI",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
-      "summary": "DeepMind announced Gemini Ultra 2, which scored a record 92% on the IMO 2026 problem set using a novel chain-of-thought search approach combined with formal verification via Lean 4. The system combines a large language model with a reinforcement-learned proof planner, representing a significant step toward AI systems that can perform rigorous mathematical discovery. The research has immediate implications for automated theorem proving and scientific reasoning pipelines.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-11-18"
-    },
-    {
-      "id": "3",
-      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Automotive Manufacturing Lines",
-      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots on select assembly lines at its Austin Gigafactory, handling tasks like parts sorting, quality visual inspection, and bin picking. The Gen 3 units feature upgraded dexterous hands with 22 degrees of freedom and onboard vision-language models for interpreting natural language task instructions. Tesla reports a 4x improvement in task completion reliability over Gen 2 and plans broader factory rollout in Q1 2027.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
       "date": "2026-11-25"
     },
     {
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
+      "summary": "DeepMind's latest Gemini Ultra 2 model demonstrates autonomous multi-step task completion across web browsing, software engineering, and data analysis benchmarks, outperforming prior systems by a wide margin on SWE-Bench and WebArena. The model introduces a persistent memory architecture that allows long-running agents to maintain coherent plans over hours of operation.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "3",
+      "title": "Tesla Optimus Gen 3 Enters Limited Commercial Deployment in Factories",
+      "summary": "Tesla announced that its Optimus Gen 3 humanoid robot has begun working alongside human employees at three partner manufacturing facilities in Texas and Nevada. The robots handle repetitive pick-and-place, inspection, and palletizing tasks with improved dexterity from new tendon-driven hands featuring 22 degrees of freedom.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
+      "category": "Robotics",
+      "date": "2026-11-22"
+    },
+    {
       "id": "4",
-      "title": "Boston Dynamics and Hyundai Unveil Atlas Commercial Platform for Construction Site Autonomy",
-      "summary": "Boston Dynamics officially launched the commercial version of its electric Atlas humanoid robot, targeting construction and heavy industrial applications in partnership with Hyundai Engineering. The platform includes an integrated perception stack using lidar-visual SLAM and can autonomously navigate unstructured job sites while carrying up to 25 kg payloads. Early pilot programs with three major construction firms show a 30% reduction in time for repetitive material transport tasks.",
+      "title": "Boston Dynamics and Hyundai Unveil Atlas Electric for Hazardous Environment Inspection",
+      "summary": "Boston Dynamics revealed a ruggedized variant of its fully electric Atlas humanoid robot designed for autonomous inspection in oil refineries, nuclear facilities, and chemical plants. The robot uses a vision-language model for anomaly detection and can navigate confined spaces, climb ladders, and operate valve handles without human teleoperation.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
       "category": "Robotics",
-      "date": "2026-11-20"
+      "date": "2026-11-30"
     },
     {
       "id": "5",
-      "title": "Anthropic Introduces Constitutional AI 2.0 Framework with Real-Time Oversight Guarantees",
-      "summary": "Anthropic published a major update to its Constitutional AI methodology, introducing formal runtime monitoring that provides provable guarantees against certain classes of harmful outputs using lightweight verification layers. The CAI 2.0 framework integrates a compact rule-checking model that operates in parallel with the generative model, adding less than 8% latency overhead. The approach has been adopted as a reference architecture by the newly formed US AI Safety Institute for frontier model evaluations.",
-      "source": "Wired",
-      "url": "https://www.wired.com",
+      "title": "Anthropic Introduces Claude with Persistent Computer Use for Enterprise Automation",
+      "summary": "Anthropic launched a new Claude capability enabling persistent, supervised computer use sessions that can run for hours, targeting enterprise workflow automation in finance, legal, and software development. The system includes robust guardrails, audit logging, and a human-in-the-loop approval framework designed to meet SOC 2 and HIPAA compliance requirements.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com",
       "category": "AI",
-      "date": "2026-11-27"
+      "date": "2026-11-29"
     },
     {
       "id": "6",
-      "title": "TSMC Begins Risk Production of 1.4nm Gate-All-Around Process Node",
-      "summary": "TSMC confirmed that its N1.4 process node, based on gate-all-around (GAA) nanosheet transistors, has entered risk production at its Kaohsiung fab, with volume production targeted for late 2027. The node promises a 20% performance gain and 35% power reduction over the current N2 process. This advancement is critical for next-generation AI accelerators and mobile SoCs, with Apple and Nvidia reportedly among the first customers to tape out test designs.",
+      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
+      "summary": "TSMC confirmed that its N1.4 process node has entered high-volume manufacturing at its Kaohsiung fab, delivering a 20% performance improvement and 30% power reduction over its 2nm node. Early customers include Apple and NVIDIA, with the node expected to power next-generation AI accelerators shipping in mid-2027.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-11-15"
+      "date": "2026-11-27"
     },
     {
       "id": "7",
-      "title": "Meta Open-Sources Full Llama 4 Model Suite Under Permissive License, Including 400B MoE Variant",
-      "summary": "Meta released the complete Llama 4 family, including a 400-billion-parameter mixture-of-experts model that activates roughly 52B parameters per forward pass, achieving performance competitive with proprietary frontier models on major benchmarks. The release includes training code, dataset documentation, and RLHF alignment recipes under an Apache 2.0-compatible license. The open-source community has already begun fine-tuning specialized variants for code generation, medical reasoning, and multilingual applications.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com",
+      "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
+      "summary": "The European AI Office initiated its first formal compliance audits under the EU AI Act's provisions for general-purpose AI models, targeting major providers including OpenAI, Google, and Meta. Companies must demonstrate systematic risk assessments, red-teaming procedures, and energy consumption disclosures, setting a global precedent for AI regulation enforcement.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com",
       "category": "Innovation",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     {
       "id": "8",
-      "title": "Sanctuary AI Demonstrates Real-Time Teleoperation-to-Autonomy Transfer for Humanoid Robot Manipulation",
-      "summary": "Canadian startup Sanctuary AI demonstrated a system where human teleoperation sessions are used to continuously train its Phoenix humanoid robot, enabling rapid acquisition of new manipulation skills with as few as 15 minutes of demonstration data. The approach uses a diffusion-based policy model that generalizes across object geometries and gripper configurations. The company announced partnerships with two major logistics firms to deploy units in warehouse environments starting in early 2027.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com",
+      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Production to 10,000 Units per Year",
+      "summary": "Figure AI closed a $1.5 billion Series C round led by Microsoft and Bezos Expeditions, valuing the company at $15 billion. The funding will build a dedicated humanoid manufacturing facility in South Carolina with a target capacity of 10,000 units annually by late 2027, with BMW and Amazon as anchor deployment customers.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com",
       "category": "Robotics",
-      "date": "2026-11-28"
+      "date": "2026-11-26"
     }
   ]
 }
