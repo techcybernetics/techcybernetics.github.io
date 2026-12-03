@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
-      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring significantly improved chain-of-thought reasoning, native image and audio generation, and a 1M-token context window. Benchmarks show substantial gains on PhD-level science questions and complex multi-step coding tasks, narrowing the gap between AI assistants and domain experts in several fields.",
+      "title": "OpenAI Launches GPT-5 with Native Multimodal Reasoning and Extended Context",
+      "summary": "OpenAI officially released GPT-5, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant improvements in long-horizon planning, mathematical proof generation, and agentic tool use, narrowing the gap toward robust general-purpose AI assistants.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
-      "category": "AI",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
-      "summary": "DeepMind's latest Gemini Ultra 2 model demonstrates autonomous multi-step task completion across web browsing, software engineering, and data analysis benchmarks, outperforming prior systems by a wide margin on SWE-Bench and WebArena. The model introduces a persistent memory architecture that allows long-running agents to maintain coherent plans over hours of operation.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
       "category": "AI",
       "date": "2026-11-28"
     },
     {
-      "id": "3",
-      "title": "Tesla Optimus Gen 3 Enters Limited Commercial Deployment in Factories",
-      "summary": "Tesla announced that its Optimus Gen 3 humanoid robot has begun working alongside human employees at three partner manufacturing facilities in Texas and Nevada. The robots handle repetitive pick-and-place, inspection, and palletizing tasks with improved dexterity from new tendon-driven hands featuring 22 degrees of freedom.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-11-22"
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Scientific Benchmarks",
+      "summary": "DeepMind's latest Gemini Ultra 2 model set new records on GPQA Diamond, MathOlympiad, and multiple scientific reasoning benchmarks, outperforming previous frontier models by significant margins. The model leverages a novel mixture-of-experts architecture with improved routing and training efficiency, reducing compute costs by roughly 40% compared to the prior generation.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-11-25"
     },
     {
-      "id": "4",
-      "title": "Boston Dynamics and Hyundai Unveil Atlas Electric for Hazardous Environment Inspection",
-      "summary": "Boston Dynamics revealed a ruggedized variant of its fully electric Atlas humanoid robot designed for autonomous inspection in oil refineries, nuclear facilities, and chemical plants. The robot uses a vision-language model for anomaly detection and can navigate confined spaces, climb ladders, and operate valve handles without human teleoperation.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
+      "id": "3",
+      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Automotive Factories",
+      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots in select Gigafactory production lines for materials handling and repetitive assembly tasks. The Gen 3 units feature improved dexterous manipulation with 22-DOF hands and onboard vision-language models for task instruction, though Tesla acknowledged the robots still require human supervisory oversight for edge cases.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
       "category": "Robotics",
       "date": "2026-11-30"
     },
     {
+      "id": "4",
+      "title": "Boston Dynamics and Hyundai Unveil Atlas Commercial Platform for Construction",
+      "summary": "Boston Dynamics officially launched the commercial Atlas platform tailored for construction site operations, including heavy-object manipulation, site inspection, and autonomous navigation across unstructured terrain. The electric-hydraulic hybrid system can operate for up to 6 hours continuously and integrates LiDAR-vision SLAM with foundation-model-based task planning.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org",
+      "category": "Robotics",
+      "date": "2026-11-22"
+    },
+    {
       "id": "5",
-      "title": "Anthropic Introduces Claude with Persistent Computer Use for Enterprise Automation",
-      "summary": "Anthropic launched a new Claude capability enabling persistent, supervised computer use sessions that can run for hours, targeting enterprise workflow automation in finance, legal, and software development. The system includes robust guardrails, audit logging, and a human-in-the-loop approval framework designed to meet SOC 2 and HIPAA compliance requirements.",
+      "title": "Anthropic Introduces Constitutional AI Oversight Framework for Enterprise Agents",
+      "summary": "Anthropic released a new enterprise framework allowing organizations to define granular constitutional constraints for autonomous AI agents operating in production environments. The system provides real-time audit trails, interpretable chain-of-thought logging, and automatic escalation protocols when agents encounter decisions outside their defined operating boundaries, addressing a key barrier to enterprise AI adoption.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com",
+      "url": "https://www.techcrunch.com",
       "category": "AI",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "6",
-      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC confirmed that its N1.4 process node has entered high-volume manufacturing at its Kaohsiung fab, delivering a 20% performance improvement and 30% power reduction over its 2nm node. Early customers include Apple and NVIDIA, with the node expected to power next-generation AI accelerators shipping in mid-2027.",
-      "source": "AnandTech",
-      "url": "https://www.anandtech.com",
-      "category": "Innovation",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "7",
-      "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
-      "summary": "The European AI Office initiated its first formal compliance audits under the EU AI Act's provisions for general-purpose AI models, targeting major providers including OpenAI, Google, and Meta. Companies must demonstrate systematic risk assessments, red-teaming procedures, and energy consumption disclosures, setting a global precedent for AI regulation enforcement.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com",
-      "category": "Innovation",
       "date": "2026-12-01"
     },
     {
-      "id": "8",
-      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Production to 10,000 Units per Year",
-      "summary": "Figure AI closed a $1.5 billion Series C round led by Microsoft and Bezos Expeditions, valuing the company at $15 billion. The funding will build a dedicated humanoid manufacturing facility in South Carolina with a target capacity of 10,000 units annually by late 2027, with BMW and Amazon as anchor deployment customers.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com",
-      "category": "Robotics",
+      "id": "6",
+      "title": "TSMC's 1.4nm Process Node Enters Risk Production Ahead of Schedule",
+      "summary": "TSMC announced that its A14 (1.4nm-class) process technology has entered risk production, roughly one quarter ahead of the originally projected timeline. The node uses gate-all-around nanosheet transistors with backside power delivery, promising an 18% speed improvement and 25% power reduction over the N2 node, with volume production expected in late 2027.",
+      "source": "AnandTech",
+      "url": "https://www.anandtech.com",
+      "category": "Innovation",
       "date": "2026-11-26"
+    },
+    {
+      "id": "7",
+      "title": "Microsoft and Quantinuum Demonstrate Useful Quantum Error Correction at Scale",
+      "summary": "Microsoft and Quantinuum jointly demonstrated a logical qubit system sustaining error rates below the threshold needed for practical quantum advantage on specific optimization and chemistry simulation problems. Using 56 physical qubits to encode 12 logical qubits with real-time error correction, the result marks a significant milestone toward fault-tolerant quantum computing.",
+      "source": "Nature",
+      "url": "https://www.nature.com",
+      "category": "Innovation",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "8",
+      "title": "EU AI Act Enforcement Begins with First Wave of High-Risk System Audits",
+      "summary": "The European Union's AI Office initiated its first formal compliance audits under the AI Act, targeting high-risk AI systems in healthcare diagnostics, credit scoring, and autonomous vehicles operating within member states. Several major US tech firms received formal information requests, signaling that the regulation's extraterritorial provisions are being actively enforced and setting precedents for global AI governance.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com",
+      "category": "Innovation",
+      "date": "2026-12-02"
     }
   ]
 }
