@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "articles": [
     {
       "id": "1",
       "title": "OpenAI Launches GPT-5 with Native Multimodal Reasoning and Extended Context",
-      "summary": "OpenAI officially released GPT-5, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant improvements in long-horizon planning, mathematical proof generation, and agentic tool use, narrowing the gap toward robust general-purpose AI assistants.",
+      "summary": "OpenAI officially released GPT-5, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant improvements in long-horizon planning tasks and mathematical proof generation, narrowing the gap with domain-specific expert systems. Benchmarks show a 35% improvement over GPT-4o on graduate-level STEM evaluations.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
       "category": "AI",
@@ -12,66 +12,66 @@
     },
     {
       "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Scientific Benchmarks",
-      "summary": "DeepMind's latest Gemini Ultra 2 model set new records on GPQA Diamond, MathOlympiad, and multiple scientific reasoning benchmarks, outperforming previous frontier models by significant margins. The model leverages a novel mixture-of-experts architecture with improved routing and training efficiency, reducing compute costs by roughly 40% compared to the prior generation.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Coding Benchmarks",
+      "summary": "DeepMind's latest Gemini Ultra 2 model set new records on SWE-Bench and HumanEval-X, autonomously resolving over 72% of real-world GitHub issues in end-to-end evaluations. The model introduces a novel recursive self-verification architecture that allows it to iteratively debug and test its own generated code. Google is integrating the model directly into an overhauled version of Project IDX and Android Studio.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com",
       "category": "AI",
-      "date": "2026-11-25"
+      "date": "2026-12-02"
     },
     {
       "id": "3",
-      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Automotive Factories",
-      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots in select Gigafactory production lines for materials handling and repetitive assembly tasks. The Gen 3 units feature improved dexterous manipulation with 22-DOF hands and onboard vision-language models for task instruction, though Tesla acknowledged the robots still require human supervisory oversight for edge cases.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "4",
-      "title": "Boston Dynamics and Hyundai Unveil Atlas Commercial Platform for Construction",
-      "summary": "Boston Dynamics officially launched the commercial Atlas platform tailored for construction site operations, including heavy-object manipulation, site inspection, and autonomous navigation across unstructured terrain. The electric-hydraulic hybrid system can operate for up to 6 hours continuously and integrates LiDAR-vision SLAM with foundation-model-based task planning.",
+      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse Logistics",
+      "summary": "Boston Dynamics began taking commercial orders for its fully electric Atlas humanoid robot, targeting warehouse and logistics operations with an initial deployment at DHL and Amazon facilities. The robot features improved dexterous manipulation with 22-DOF hands and can operate autonomously for 4-hour shifts before requiring a 45-minute fast charge. Pricing starts at a lease model of approximately $150K/year per unit, undercutting earlier analyst estimates.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
       "category": "Robotics",
-      "date": "2026-11-22"
+      "date": "2026-11-25"
     },
     {
-      "id": "5",
-      "title": "Anthropic Introduces Constitutional AI Oversight Framework for Enterprise Agents",
-      "summary": "Anthropic released a new enterprise framework allowing organizations to define granular constitutional constraints for autonomous AI agents operating in production environments. The system provides real-time audit trails, interpretable chain-of-thought logging, and automatic escalation protocols when agents encounter decisions outside their defined operating boundaries, addressing a key barrier to enterprise AI adoption.",
-      "source": "TechCrunch",
-      "url": "https://www.techcrunch.com",
-      "category": "AI",
+      "id": "4",
+      "title": "Figure AI and BMW Expand Humanoid Robot Deployment Across European Assembly Lines",
+      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robot deployment to three additional BMW manufacturing plants in Germany, bringing the total fleet to over 200 units performing assembly-assist and quality inspection tasks. The robots leverage on-device vision-language models for real-time task adaptation without cloud connectivity. BMW reported a 14% throughput improvement in sections where the robots operate alongside human workers.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
+      "category": "Robotics",
       "date": "2026-12-01"
     },
     {
+      "id": "5",
+      "title": "Anthropic Introduces 'Constitutional Classifiers' Framework to Mitigate Jailbreaks at Scale",
+      "summary": "Anthropic published a paper and open-source toolkit for Constitutional Classifiers, a layered defense system that reduces successful jailbreak attacks on production LLMs by over 95% according to internal red-team evaluations. The approach trains lightweight classifier models on constitutionally-generated adversarial examples and runs them as guardrails around the base model. The framework is model-agnostic and has already been adopted by several enterprise API providers.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-11-30"
+    },
+    {
       "id": "6",
-      "title": "TSMC's 1.4nm Process Node Enters Risk Production Ahead of Schedule",
-      "summary": "TSMC announced that its A14 (1.4nm-class) process technology has entered risk production, roughly one quarter ahead of the originally projected timeline. The node uses gate-all-around nanosheet transistors with backside power delivery, promising an 18% speed improvement and 25% power reduction over the N2 node, with volume production expected in late 2027.",
+      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
+      "summary": "TSMC confirmed it has entered high-volume manufacturing on its N1.4 process node at its Fab 20 facility in Hsinchu, approximately two months ahead of the originally projected timeline. The node delivers a 20% performance gain and 30% power reduction over N2, with backside power delivery and gate-all-around nanosheet transistors. Apple and Nvidia are reported to be first customers with chips taping out for late-2027 consumer products.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-11-26"
+      "date": "2026-12-03"
     },
     {
       "id": "7",
-      "title": "Microsoft and Quantinuum Demonstrate Useful Quantum Error Correction at Scale",
-      "summary": "Microsoft and Quantinuum jointly demonstrated a logical qubit system sustaining error rates below the threshold needed for practical quantum advantage on specific optimization and chemistry simulation problems. Using 56 physical qubits to encode 12 logical qubits with real-time error correction, the result marks a significant milestone toward fault-tolerant quantum computing.",
+      "title": "Microsoft and Quantinuum Demonstrate Fault-Tolerant Logical Qubit Operations Below Error Threshold",
+      "summary": "Microsoft and Quantinuum jointly announced they have achieved repeated fault-tolerant operations on logical qubits with error rates below the critical threshold needed for practical quantum error correction, using Quantinuum's H3 trapped-ion system. The demonstration sustained 24 logical qubits through over 100 rounds of syndrome extraction with a logical error rate of 10⁻⁶ per round. This milestone is considered a critical step toward commercially viable quantum computing within the decade.",
       "source": "Nature",
       "url": "https://www.nature.com",
       "category": "Innovation",
-      "date": "2026-11-20"
+      "date": "2026-11-27"
     },
     {
       "id": "8",
-      "title": "EU AI Act Enforcement Begins with First Wave of High-Risk System Audits",
-      "summary": "The European Union's AI Office initiated its first formal compliance audits under the AI Act, targeting high-risk AI systems in healthcare diagnostics, credit scoring, and autonomous vehicles operating within member states. Several major US tech firms received formal information requests, signaling that the regulation's extraterritorial provisions are being actively enforced and setting precedents for global AI governance.",
+      "title": "EU AI Act Enforcement Begins with First Compliance Audits Targeting Foundation Model Providers",
+      "summary": "The European Commission initiated its first formal compliance audits under the EU AI Act, targeting major foundation model providers including OpenAI, Google, and Meta regarding their general-purpose AI systems classified as systemic risk. Auditors are examining training data documentation, red-teaming reports, and energy consumption disclosures as required under the Act's provisions that took full effect in August 2026. The outcome of these audits is expected to set enforcement precedents for the global AI regulatory landscape.",
       "source": "Financial Times",
       "url": "https://www.ft.com",
       "category": "Innovation",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
     }
   ]
 }
