@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Native Multimodal Reasoning and Extended Context",
-      "summary": "OpenAI officially released GPT-5, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant improvements in long-horizon planning tasks and mathematical proof generation, narrowing the gap with domain-specific expert systems. Benchmarks show a 35% improvement over GPT-4o on graduate-level STEM evaluations.",
+      "title": "OpenAI Launches GPT-5 with Enhanced Reasoning and Multimodal Capabilities",
+      "summary": "OpenAI officially released GPT-5, featuring significantly improved chain-of-thought reasoning, native multimodal understanding across text, image, audio, and video, and a vastly expanded context window. Benchmarks show major gains on graduate-level STEM problems and complex code generation tasks, narrowing the gap to human expert performance on several professional exams.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
       "category": "AI",
@@ -12,65 +12,65 @@
     },
     {
       "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Coding Benchmarks",
-      "summary": "DeepMind's latest Gemini Ultra 2 model set new records on SWE-Bench and HumanEval-X, autonomously resolving over 72% of real-world GitHub issues in end-to-end evaluations. The model introduces a novel recursive self-verification architecture that allows it to iteratively debug and test its own generated code. Google is integrating the model directly into an overhauled version of Project IDX and Android Studio.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
+      "summary": "DeepMind unveiled Gemini Ultra 2, which demonstrates breakthrough performance on agentic task-completion benchmarks, autonomously navigating multi-step workflows across web browsers, IDEs, and enterprise software. The model introduces a novel persistent memory architecture that allows it to maintain coherent long-horizon plans over sessions spanning hours.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
       "category": "AI",
       "date": "2026-12-02"
     },
     {
       "id": "3",
-      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse Logistics",
-      "summary": "Boston Dynamics began taking commercial orders for its fully electric Atlas humanoid robot, targeting warehouse and logistics operations with an initial deployment at DHL and Amazon facilities. The robot features improved dexterous manipulation with 22-DOF hands and can operate autonomously for 4-hour shifts before requiring a 45-minute fast charge. Pricing starts at a lease model of approximately $150K/year per unit, undercutting earlier analyst estimates.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
+      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Automotive Manufacturing",
+      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots on select production lines at its Austin Gigafactory, handling tasks including parts sorting, component insertion, and quality inspection. The Gen 3 units feature improved dexterous manipulation with 22-DOF hands and can be retrained on new assembly tasks in under two hours using demonstration-based learning.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
       "category": "Robotics",
       "date": "2026-11-25"
     },
     {
       "id": "4",
-      "title": "Figure AI and BMW Expand Humanoid Robot Deployment Across European Assembly Lines",
-      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robot deployment to three additional BMW manufacturing plants in Germany, bringing the total fleet to over 200 units performing assembly-assist and quality inspection tasks. The robots leverage on-device vision-language models for real-time task adaptation without cloud connectivity. BMW reported a 14% throughput improvement in sections where the robots operate alongside human workers.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
+      "title": "Boston Dynamics and Hyundai Unveil Atlas Commercial Platform for Logistics",
+      "summary": "Boston Dynamics officially launched its commercial electric Atlas platform tailored for warehouse logistics, featuring autonomous mobile manipulation in unstructured environments. The system integrates a foundation model-based perception stack that allows it to handle novel objects without retraining, achieving a 95% first-attempt grasp success rate across diverse SKU types.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org",
       "category": "Robotics",
       "date": "2026-12-01"
     },
     {
       "id": "5",
-      "title": "Anthropic Introduces 'Constitutional Classifiers' Framework to Mitigate Jailbreaks at Scale",
-      "summary": "Anthropic published a paper and open-source toolkit for Constitutional Classifiers, a layered defense system that reduces successful jailbreak attacks on production LLMs by over 95% according to internal red-team evaluations. The approach trains lightweight classifier models on constitutionally-generated adversarial examples and runs them as guardrails around the base model. The framework is model-agnostic and has already been adopted by several enterprise API providers.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
+      "title": "Anthropic Introduces Constitutional AI 2.0 with Verifiable Safety Guarantees",
+      "summary": "Anthropic published a new framework called Constitutional AI 2.0, which provides formally verifiable bounds on model behavior using a combination of mechanistic interpretability probes and runtime monitoring. The approach enables enterprise customers to deploy Claude-based systems with certified compliance constraints, a significant step toward auditable AI safety in regulated industries.",
+      "source": "Anthropic Research Blog",
+      "url": "https://www.anthropic.com",
       "category": "AI",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "6",
-      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC confirmed it has entered high-volume manufacturing on its N1.4 process node at its Fab 20 facility in Hsinchu, approximately two months ahead of the originally projected timeline. The node delivers a 20% performance gain and 30% power reduction over N2, with backside power delivery and gate-all-around nanosheet transistors. Apple and Nvidia are reported to be first customers with chips taping out for late-2027 consumer products.",
-      "source": "AnandTech",
-      "url": "https://www.anandtech.com",
-      "category": "Innovation",
       "date": "2026-12-03"
     },
     {
-      "id": "7",
-      "title": "Microsoft and Quantinuum Demonstrate Fault-Tolerant Logical Qubit Operations Below Error Threshold",
-      "summary": "Microsoft and Quantinuum jointly announced they have achieved repeated fault-tolerant operations on logical qubits with error rates below the critical threshold needed for practical quantum error correction, using Quantinuum's H3 trapped-ion system. The demonstration sustained 24 logical qubits through over 100 rounds of syndrome extraction with a logical error rate of 10⁻⁶ per round. This milestone is considered a critical step toward commercially viable quantum computing within the decade.",
-      "source": "Nature",
-      "url": "https://www.nature.com",
+      "id": "6",
+      "title": "TSMC Begins Volume Production of 1.4nm GAA Process Node",
+      "summary": "TSMC announced it has commenced high-volume manufacturing on its N1.4 process node using gate-all-around transistor architecture at its Kaohsiung fab. The node delivers a 20% performance uplift and 30% power reduction over the N2 node, with early yields reported as ahead of schedule, positioning it as the target process for next-generation AI accelerator chips arriving in 2027.",
+      "source": "AnandTech",
+      "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-11-27"
+      "date": "2026-11-22"
+    },
+    {
+      "id": "7",
+      "title": "Microsoft and Atom Computing Demonstrate Commercially Relevant Logical Qubit Milestone",
+      "summary": "Microsoft, in partnership with Atom Computing, demonstrated a 32-logical-qubit neutral-atom quantum processor with error rates below the threshold needed for useful quantum error correction. The system ran a materials-science simulation that would take classical supercomputers weeks, completing it in under four hours — marking a credible step toward practical quantum advantage.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com",
+      "category": "Innovation",
+      "date": "2026-11-30"
     },
     {
       "id": "8",
-      "title": "EU AI Act Enforcement Begins with First Compliance Audits Targeting Foundation Model Providers",
-      "summary": "The European Commission initiated its first formal compliance audits under the EU AI Act, targeting major foundation model providers including OpenAI, Google, and Meta regarding their general-purpose AI systems classified as systemic risk. Auditors are examining training data documentation, red-teaming reports, and energy consumption disclosures as required under the Act's provisions that took full effect in August 2026. The outcome of these audits is expected to set enforcement precedents for the global AI regulatory landscape.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com",
-      "category": "Innovation",
+      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Production",
+      "summary": "Figure AI closed a $1.5 billion Series C round led by Bezos Expeditions and Microsoft, valuing the company at $15 billion. The funding will be used to build a dedicated humanoid robot manufacturing facility in South Carolina and to expand its partnership with BMW, where Figure 02 robots are performing over 20 distinct tasks on assembly lines.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "category": "Robotics",
       "date": "2026-12-04"
     }
   ]
