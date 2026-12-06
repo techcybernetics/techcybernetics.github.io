@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Enhanced Reasoning and Multimodal Capabilities",
-      "summary": "OpenAI officially released GPT-5, featuring significantly improved chain-of-thought reasoning, native multimodal understanding across text, image, audio, and video, and a vastly expanded context window. Benchmarks show major gains on graduate-level STEM problems and complex code generation tasks, narrowing the gap to human expert performance on several professional exams.",
+      "title": "OpenAI Launches GPT-5 Turbo with Native Multimodal Reasoning Across Text, Image, Audio, and Video",
+      "summary": "OpenAI released GPT-5 Turbo, featuring deeply integrated multimodal reasoning that can jointly process and generate across text, image, audio, and video modalities in a single forward pass. The model demonstrates significant improvements on complex scientific reasoning benchmarks and real-time video understanding tasks, narrowing the gap between AI perception and human-level contextual comprehension.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
-      "category": "AI",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
-      "summary": "DeepMind unveiled Gemini Ultra 2, which demonstrates breakthrough performance on agentic task-completion benchmarks, autonomously navigating multi-step workflows across web browsers, IDEs, and enterprise software. The model introduces a novel persistent memory architecture that allows it to maintain coherent long-horizon plans over sessions spanning hours.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "3",
-      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Automotive Manufacturing",
-      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots on select production lines at its Austin Gigafactory, handling tasks including parts sorting, component insertion, and quality inspection. The Gen 3 units feature improved dexterous manipulation with 22-DOF hands and can be retrained on new assembly tasks in under two hours using demonstration-based learning.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "4",
-      "title": "Boston Dynamics and Hyundai Unveil Atlas Commercial Platform for Logistics",
-      "summary": "Boston Dynamics officially launched its commercial electric Atlas platform tailored for warehouse logistics, featuring autonomous mobile manipulation in unstructured environments. The system integrates a foundation model-based perception stack that allows it to handle novel objects without retraining, achieving a 95% first-attempt grasp success rate across diverse SKU types.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
-      "category": "Robotics",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "5",
-      "title": "Anthropic Introduces Constitutional AI 2.0 with Verifiable Safety Guarantees",
-      "summary": "Anthropic published a new framework called Constitutional AI 2.0, which provides formally verifiable bounds on model behavior using a combination of mechanistic interpretability probes and runtime monitoring. The approach enables enterprise customers to deploy Claude-based systems with certified compliance constraints, a significant step toward auditable AI safety in regulated industries.",
-      "source": "Anthropic Research Blog",
-      "url": "https://www.anthropic.com",
       "category": "AI",
       "date": "2026-12-03"
     },
     {
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
+      "summary": "DeepMind announced Gemini Ultra 2, which scored gold-medal level on the 2026 International Mathematical Olympiad problem set, solving 5 out of 6 problems with fully rigorous proofs. The system combines large-scale language modeling with a novel formal verification loop that iteratively checks and refines proof steps, representing a major advance in AI-driven mathematical reasoning.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "3",
+      "title": "Boston Dynamics Unveils Atlas Gen-3 with Dexterous Manipulation for Warehouse Logistics",
+      "summary": "Boston Dynamics revealed the third generation of its electric Atlas humanoid robot, now equipped with highly dexterous five-fingered hands capable of picking, orienting, and packing irregularly shaped objects at near-human speed. The company announced pilot deployments with DHL and Amazon, targeting full commercial availability in mid-2027 for warehouse and logistics applications.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org",
+      "category": "Robotics",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "4",
+      "title": "Tesla Optimus Robots Begin Limited Production-Line Tasks at Fremont Factory",
+      "summary": "Tesla confirmed that a fleet of approximately 100 Optimus Gen-2 humanoid robots are now performing repetitive material handling and component sorting tasks on the Fremont factory floor alongside human workers. Internal metrics show the robots operating at roughly 60% of human throughput but with continuous uptime, marking Tesla's first meaningful deployment of Optimus in its own manufacturing pipeline.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
+      "category": "Robotics",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "5",
+      "title": "Anthropic Introduces Constitutional AI Oversight Framework for Enterprise Deployments",
+      "summary": "Anthropic published a comprehensive Constitutional AI Oversight (CAIO) framework designed for enterprise customers deploying large language models in regulated industries such as healthcare and finance. The framework includes real-time monitoring agents that audit model outputs against predefined constitutional principles, with automatic escalation and human-in-the-loop intervention triggers, addressing growing regulatory demands for AI accountability.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com",
+      "category": "AI",
+      "date": "2026-12-02"
+    },
+    {
       "id": "6",
-      "title": "TSMC Begins Volume Production of 1.4nm GAA Process Node",
-      "summary": "TSMC announced it has commenced high-volume manufacturing on its N1.4 process node using gate-all-around transistor architecture at its Kaohsiung fab. The node delivers a 20% performance uplift and 30% power reduction over the N2 node, with early yields reported as ahead of schedule, positioning it as the target process for next-generation AI accelerator chips arriving in 2027.",
+      "title": "TSMC Begins Risk Production on A14 2nm Node with Gate-All-Around Transistors",
+      "summary": "TSMC announced it has commenced risk production on its A14 2nm process node utilizing gate-all-around (GAA) nanosheet transistors, promising an 18% speed improvement and 30% power reduction over its current N3E node. The node is expected to power next-generation AI accelerators and mobile SoCs from Apple, Nvidia, and AMD beginning in late 2027, sustaining the semiconductor scaling trajectory critical for AI compute demands.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-11-22"
+      "date": "2026-11-25"
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Commercially Relevant Logical Qubit Milestone",
-      "summary": "Microsoft, in partnership with Atom Computing, demonstrated a 32-logical-qubit neutral-atom quantum processor with error rates below the threshold needed for useful quantum error correction. The system ran a materials-science simulation that would take classical supercomputers weeks, completing it in under four hours — marking a credible step toward practical quantum advantage.",
+      "title": "Breakthrough Solid-State Battery from QuantumScape Achieves 1,000-Cycle Durability in EV-Scale Cells",
+      "summary": "QuantumScape reported that its latest solid-state lithium-metal battery cells have achieved over 1,000 charge-discharge cycles while retaining more than 90% capacity in automotive-format pouch cells. This milestone addresses the key durability concern that has hindered solid-state battery commercialization, with the company targeting initial supply agreements with Volkswagen's PowerCo for 2028 vehicle platforms.",
       "source": "Ars Technica",
       "url": "https://arstechnica.com",
       "category": "Innovation",
-      "date": "2026-11-30"
+      "date": "2026-12-05"
     },
     {
       "id": "8",
-      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Production",
-      "summary": "Figure AI closed a $1.5 billion Series C round led by Bezos Expeditions and Microsoft, valuing the company at $15 billion. The funding will be used to build a dedicated humanoid robot manufacturing facility in South Carolina and to expand its partnership with BMW, where Figure 02 robots are performing over 20 distinct tasks on assembly lines.",
+      "title": "Meta Open-Sources Llama 4 Foundation Models with 500B MoE Architecture",
+      "summary": "Meta released Llama 4, a family of open-weight foundation models featuring a 500-billion-parameter mixture-of-experts architecture that activates roughly 60 billion parameters per inference pass. Benchmarks show Llama 4 competing with proprietary frontier models on code generation, multilingual tasks, and long-context reasoning up to 256K tokens, further accelerating the open-source AI ecosystem and enterprise adoption of self-hosted models.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com",
-      "category": "Robotics",
-      "date": "2026-12-04"
+      "category": "Innovation",
+      "date": "2026-11-30"
     }
   ]
 }
