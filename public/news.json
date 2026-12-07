@@ -1,76 +1,76 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 Turbo with Native Multimodal Reasoning Across Text, Image, Audio, and Video",
-      "summary": "OpenAI released GPT-5 Turbo, featuring deeply integrated multimodal reasoning that can jointly process and generate across text, image, audio, and video modalities in a single forward pass. The model demonstrates significant improvements on complex scientific reasoning benchmarks and real-time video understanding tasks, narrowing the gap between AI perception and human-level contextual comprehension.",
+      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Enhanced Long-Context Reasoning",
+      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring a 2-million-token context window with significantly improved faithfulness on long-document retrieval and multi-step reasoning tasks. Benchmarks show a 12% improvement over the previous generation on GPQA Diamond and new state-of-the-art results on several agentic coding benchmarks, intensifying competition with OpenAI's o3 family.",
       "source": "The Verge",
-      "url": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai",
       "category": "AI",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
-      "summary": "DeepMind announced Gemini Ultra 2, which scored gold-medal level on the 2026 International Mathematical Olympiad problem set, solving 5 out of 6 problems with fully rigorous proofs. The system combines large-scale language modeling with a novel formal verification loop that iteratively checks and refines proof steps, representing a major advance in AI-driven mathematical reasoning.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "3",
-      "title": "Boston Dynamics Unveils Atlas Gen-3 with Dexterous Manipulation for Warehouse Logistics",
-      "summary": "Boston Dynamics revealed the third generation of its electric Atlas humanoid robot, now equipped with highly dexterous five-fingered hands capable of picking, orienting, and packing irregularly shaped objects at near-human speed. The company announced pilot deployments with DHL and Amazon, targeting full commercial availability in mid-2027 for warehouse and logistics applications.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
-      "category": "Robotics",
       "date": "2026-12-04"
     },
     {
-      "id": "4",
-      "title": "Tesla Optimus Robots Begin Limited Production-Line Tasks at Fremont Factory",
-      "summary": "Tesla confirmed that a fleet of approximately 100 Optimus Gen-2 humanoid robots are now performing repetitive material handling and component sorting tasks on the Fremont factory floor alongside human workers. Internal metrics show the robots operating at roughly 60% of human throughput but with continuous uptime, marking Tesla's first meaningful deployment of Optimus in its own manufacturing pipeline.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "5",
-      "title": "Anthropic Introduces Constitutional AI Oversight Framework for Enterprise Deployments",
-      "summary": "Anthropic published a comprehensive Constitutional AI Oversight (CAIO) framework designed for enterprise customers deploying large language models in regulated industries such as healthcare and finance. The framework includes real-time monitoring agents that audit model outputs against predefined constitutional principles, with automatic escalation and human-in-the-loop intervention triggers, addressing growing regulatory demands for AI accountability.",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com",
+      "id": "2",
+      "title": "OpenAI Launches Full o3 Model with Improved Tool Use and Reduced Hallucination Rates",
+      "summary": "OpenAI publicly released the full o3 reasoning model after months of red-teaming, showcasing substantial reductions in hallucination rates compared to o1 and dramatically improved function-calling reliability. The model introduces a new 'deliberative alignment' mechanism where the chain-of-thought explicitly references safety policies, marking a shift in how reasoning models handle guardrails.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/ai",
       "category": "AI",
       "date": "2026-12-02"
     },
     {
-      "id": "6",
-      "title": "TSMC Begins Risk Production on A14 2nm Node with Gate-All-Around Transistors",
-      "summary": "TSMC announced it has commenced risk production on its A14 2nm process node utilizing gate-all-around (GAA) nanosheet transistors, promising an 18% speed improvement and 30% power reduction over its current N3E node. The node is expected to power next-generation AI accelerators and mobile SoCs from Apple, Nvidia, and AMD beginning in late 2027, sustaining the semiconductor scaling trajectory critical for AI compute demands.",
-      "source": "AnandTech",
-      "url": "https://www.anandtech.com",
-      "category": "Innovation",
-      "date": "2026-11-25"
+      "id": "3",
+      "title": "Boston Dynamics Atlas Robot Demonstrates Autonomous Warehouse Pallet Stacking in Commercial Pilot",
+      "summary": "Boston Dynamics announced results from a six-month commercial pilot where its electric Atlas humanoid autonomously stacked and sorted pallets in a Hyundai logistics facility with 97.3% task success rate. The system uses a foundation world model for real-time grasp planning and collision avoidance, representing one of the first sustained commercial deployments of a general-purpose humanoid in industrial logistics.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/robotics",
+      "category": "Robotics",
+      "date": "2026-12-03"
     },
     {
-      "id": "7",
-      "title": "Breakthrough Solid-State Battery from QuantumScape Achieves 1,000-Cycle Durability in EV-Scale Cells",
-      "summary": "QuantumScape reported that its latest solid-state lithium-metal battery cells have achieved over 1,000 charge-discharge cycles while retaining more than 90% capacity in automotive-format pouch cells. This milestone addresses the key durability concern that has hindered solid-state battery commercialization, with the company targeting initial supply agreements with Volkswagen's PowerCo for 2028 vehicle platforms.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com",
+      "id": "4",
+      "title": "Figure and BMW Expand Humanoid Robot Deployment to Second Manufacturing Plant",
+      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robot deployment with BMW to a second Spartanburg assembly facility, with over 50 units now performing bin picking, part insertion, and quality inspection tasks. The expansion follows positive results showing a 28% throughput improvement in targeted line segments, with the robots leveraging on-device vision-language models for flexible task adaptation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/robotics",
+      "category": "Robotics",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "5",
+      "title": "Anthropic Introduces Constitutional Classifiers to Defend Against Universal Jailbreaks",
+      "summary": "Anthropic published research on a new 'Constitutional Classifiers' system that reduces successful jailbreak rates on Claude to under 2% across a broad attack taxonomy, including adaptive adversarial attacks. The approach trains input/output classifier pairs using synthetically generated data guided by constitutional principles, offering a scalable defense layer that can be tuned independently of the base model.",
+      "source": "Anthropic Research Blog",
+      "url": "https://www.anthropic.com/research",
+      "category": "AI",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "6",
+      "title": "TSMC Begins Risk Production of 1.4nm A14 Process Node Ahead of Schedule",
+      "summary": "TSMC confirmed it has entered risk production on its A14 (1.4nm-class) process node, approximately one quarter ahead of its original roadmap, using gate-all-around nanosheet transistors. The node is expected to deliver 20-25% speed improvement or 30% power reduction versus N2, with initial capacity earmarked for Apple and Nvidia's next-generation chips arriving in late 2027.",
+      "source": "AnandTech",
+      "url": "https://www.anandtech.com",
       "category": "Innovation",
       "date": "2026-12-05"
     },
     {
-      "id": "8",
-      "title": "Meta Open-Sources Llama 4 Foundation Models with 500B MoE Architecture",
-      "summary": "Meta released Llama 4, a family of open-weight foundation models featuring a 500-billion-parameter mixture-of-experts architecture that activates roughly 60 billion parameters per inference pass. Benchmarks show Llama 4 competing with proprietary frontier models on code generation, multilingual tasks, and long-context reasoning up to 256K tokens, further accelerating the open-source AI ecosystem and enterprise adoption of self-hosted models.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com",
+      "id": "7",
+      "title": "Microsoft and Atom Computing Demonstrate Reliable Logical Qubit Operations Above Error Correction Threshold",
+      "summary": "Microsoft and Atom Computing reported a breakthrough in fault-tolerant quantum computing, demonstrating sustained logical qubit operations on their neutral-atom platform with error rates consistently below the surface-code threshold across 24 logical qubits. This milestone brings practical quantum error correction closer to reality and underpins Microsoft's updated roadmap targeting useful quantum advantage in chemistry simulations by 2029.",
+      "source": "Nature",
+      "url": "https://www.nature.com/news",
       "category": "Innovation",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "8",
+      "title": "Meta Releases Open-Source Robotics Foundation Model That Generalizes Across Embodiments",
+      "summary": "Meta FAIR open-sourced a robotics foundation model trained on cross-embodiment data from over 15 robot morphologies, demonstrating zero-shot transfer of manipulation skills between dissimilar platforms including arms, bimanual systems, and mobile manipulators. The model uses a transformer-based architecture with proprioceptive tokenization, and early community benchmarks show it outperforms RT-2 on out-of-distribution generalization tasks by a significant margin.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai",
+      "category": "Robotics",
       "date": "2026-11-30"
     }
   ]
