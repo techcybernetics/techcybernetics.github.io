@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "articles": [
     {
       "id": "1",
-      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Enhanced Long-Context Reasoning",
-      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring a 2-million-token context window with significantly improved faithfulness on long-document retrieval and multi-step reasoning tasks. Benchmarks show a 12% improvement over the previous generation on GPQA Diamond and new state-of-the-art results on several agentic coding benchmarks, intensifying competition with OpenAI's o3 family.",
+      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Native Multimodal Reasoning",
+      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring significantly improved chain-of-thought reasoning across text, image, audio, and video modalities in a single unified model. The model demonstrates state-of-the-art performance on complex scientific benchmarks and long-context tasks exceeding 2 million tokens, narrowing the gap with specialized domain models.",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai",
+      "url": "https://www.theverge.com",
       "category": "AI",
       "date": "2026-12-04"
     },
     {
       "id": "2",
-      "title": "OpenAI Launches Full o3 Model with Improved Tool Use and Reduced Hallucination Rates",
-      "summary": "OpenAI publicly released the full o3 reasoning model after months of red-teaming, showcasing substantial reductions in hallucination rates compared to o1 and dramatically improved function-calling reliability. The model introduces a new 'deliberative alignment' mechanism where the chain-of-thought explicitly references safety policies, marking a shift in how reasoning models handle guardrails.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/ai",
+      "title": "OpenAI Launches o3-mini and Expands Autonomous Agent API to General Availability",
+      "summary": "OpenAI made its o3-mini reasoning model broadly available alongside the general release of its Agents API, enabling developers to build persistent, tool-using autonomous agents with built-in memory and multi-step planning. The move signals a major industry shift from chatbot-style interactions toward agentic workflows that can execute complex, multi-hour tasks with minimal human oversight.",
+      "source": "TechCrunch",
+      "url": "https://www.techcrunch.com",
       "category": "AI",
       "date": "2026-12-02"
     },
     {
       "id": "3",
-      "title": "Boston Dynamics Atlas Robot Demonstrates Autonomous Warehouse Pallet Stacking in Commercial Pilot",
-      "summary": "Boston Dynamics announced results from a six-month commercial pilot where its electric Atlas humanoid autonomously stacked and sorted pallets in a Hyundai logistics facility with 97.3% task success rate. The system uses a foundation world model for real-time grasp planning and collision avoidance, representing one of the first sustained commercial deployments of a general-purpose humanoid in industrial logistics.",
+      "title": "Boston Dynamics Atlas Robot Demonstrates Fully Autonomous Warehouse Operations",
+      "summary": "Boston Dynamics showcased its electric Atlas humanoid performing end-to-end warehouse logistics tasks including unloading mixed-SKU pallets, sorting, and shelf stocking without human teleoperation. The system leverages a vision-language-action model trained on millions of real-world manipulation episodes, achieving a 96% grasp success rate on previously unseen objects.",
       "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/robotics",
+      "url": "https://spectrum.ieee.org",
       "category": "Robotics",
-      "date": "2026-12-03"
+      "date": "2026-12-05"
     },
     {
       "id": "4",
-      "title": "Figure and BMW Expand Humanoid Robot Deployment to Second Manufacturing Plant",
-      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robot deployment with BMW to a second Spartanburg assembly facility, with over 50 units now performing bin picking, part insertion, and quality inspection tasks. The expansion follows positive results showing a 28% throughput improvement in targeted line segments, with the robots leveraging on-device vision-language models for flexible task adaptation.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/robotics",
+      "title": "Tesla Optimus Gen-3 Enters Pilot Production at Fremont Factory",
+      "summary": "Tesla confirmed that its Optimus Gen-3 humanoid robot has entered limited pilot production, with units being deployed internally at the Fremont and Austin facilities for materials handling and quality inspection. Elon Musk stated the company aims to produce several thousand units in 2027, with external sales targeted for late that year at a projected price point under $25,000.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
       "category": "Robotics",
-      "date": "2026-12-01"
+      "date": "2026-12-06"
     },
     {
       "id": "5",
-      "title": "Anthropic Introduces Constitutional Classifiers to Defend Against Universal Jailbreaks",
-      "summary": "Anthropic published research on a new 'Constitutional Classifiers' system that reduces successful jailbreak rates on Claude to under 2% across a broad attack taxonomy, including adaptive adversarial attacks. The approach trains input/output classifier pairs using synthetically generated data guided by constitutional principles, offering a scalable defense layer that can be tuned independently of the base model.",
+      "title": "Anthropic Introduces Constitutional Classifiers to Combat Jailbreaks at Scale",
+      "summary": "Anthropic published research on a new safety architecture called Constitutional Classifiers that reduces successful jailbreak rates on Claude models to under 2% while maintaining helpfulness scores. The technique uses a hierarchy of learned rules that generalize across novel attack vectors, representing a meaningful advance in scalable AI alignment without relying solely on RLHF.",
       "source": "Anthropic Research Blog",
-      "url": "https://www.anthropic.com/research",
+      "url": "https://www.anthropic.com",
       "category": "AI",
-      "date": "2026-11-29"
+      "date": "2026-12-03"
     },
     {
       "id": "6",
       "title": "TSMC Begins Risk Production of 1.4nm A14 Process Node Ahead of Schedule",
-      "summary": "TSMC confirmed it has entered risk production on its A14 (1.4nm-class) process node, approximately one quarter ahead of its original roadmap, using gate-all-around nanosheet transistors. The node is expected to deliver 20-25% speed improvement or 30% power reduction versus N2, with initial capacity earmarked for Apple and Nvidia's next-generation chips arriving in late 2027.",
+      "summary": "TSMC announced it has commenced risk production on its N1.4 (A14) process node, roughly two months ahead of the original timeline, using gate-all-around nanosheet transistors and backside power delivery. The node promises a 15% speed improvement and 30% power reduction over N2, with volume production expected in late 2027 for leading AI accelerator and mobile SoC customers.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-12-05"
+      "date": "2026-12-01"
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Reliable Logical Qubit Operations Above Error Correction Threshold",
-      "summary": "Microsoft and Atom Computing reported a breakthrough in fault-tolerant quantum computing, demonstrating sustained logical qubit operations on their neutral-atom platform with error rates consistently below the surface-code threshold across 24 logical qubits. This milestone brings practical quantum error correction closer to reality and underpins Microsoft's updated roadmap targeting useful quantum advantage in chemistry simulations by 2029.",
+      "title": "Microsoft and Atom Computing Demonstrate Logical Qubit Error Correction Below Threshold",
+      "summary": "Microsoft and Atom Computing jointly demonstrated sustained below-threshold quantum error correction on a 256-logical-qubit neutral-atom system, maintaining coherence for over 100 logical cycles. This milestone represents a critical step toward fault-tolerant quantum computing and validates Microsoft's topological error correction approach on commercially scalable hardware.",
       "source": "Nature",
-      "url": "https://www.nature.com/news",
+      "url": "https://www.nature.com",
       "category": "Innovation",
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
       "id": "8",
-      "title": "Meta Releases Open-Source Robotics Foundation Model That Generalizes Across Embodiments",
-      "summary": "Meta FAIR open-sourced a robotics foundation model trained on cross-embodiment data from over 15 robot morphologies, demonstrating zero-shot transfer of manipulation skills between dissimilar platforms including arms, bimanual systems, and mobile manipulators. The model uses a transformer-based architecture with proprioceptive tokenization, and early community benchmarks show it outperforms RT-2 on out-of-distribution generalization tasks by a significant margin.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai",
-      "category": "Robotics",
-      "date": "2026-11-30"
+      "title": "EU AI Act Enforcement Begins with First Wave of High-Risk System Audits",
+      "summary": "The European Union formally commenced enforcement of the AI Act's high-risk system provisions, with regulators in Germany, France, and the Netherlands initiating compliance audits of AI systems used in hiring, credit scoring, and law enforcement. Companies face fines of up to 7% of global revenue for non-compliance, and early reports suggest several major vendors have requested deadline extensions for full conformity assessments.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com",
+      "category": "Innovation",
+      "date": "2026-12-06"
     }
   ]
 }
