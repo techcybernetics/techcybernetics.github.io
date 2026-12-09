@@ -1,28 +1,28 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "articles": [
     {
       "id": "1",
-      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Native Multimodal Reasoning",
-      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring significantly improved chain-of-thought reasoning across text, image, audio, and video modalities in a single unified model. The model demonstrates state-of-the-art performance on complex scientific benchmarks and long-context tasks exceeding 2 million tokens, narrowing the gap with specialized domain models.",
+      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
+      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring significantly improved chain-of-thought reasoning, native image and audio generation, and a context window exceeding 500K tokens. Benchmarks show substantial gains on PhD-level science questions and complex multi-step coding tasks, narrowing the gap between AI and expert-level human performance in several specialized domains.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
-      "category": "AI",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "2",
-      "title": "OpenAI Launches o3-mini and Expands Autonomous Agent API to General Availability",
-      "summary": "OpenAI made its o3-mini reasoning model broadly available alongside the general release of its Agents API, enabling developers to build persistent, tool-using autonomous agents with built-in memory and multi-step planning. The move signals a major industry shift from chatbot-style interactions toward agentic workflows that can execute complex, multi-hour tasks with minimal human oversight.",
-      "source": "TechCrunch",
-      "url": "https://www.techcrunch.com",
       "category": "AI",
       "date": "2026-12-02"
     },
     {
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
+      "summary": "Google DeepMind released Gemini Ultra 2, which sets new records on agentic task-completion benchmarks including SWE-bench and WebArena. The model introduces a novel architecture combining mixture-of-experts with persistent memory modules, enabling it to maintain coherent multi-session context for complex software engineering and research workflows.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-12-04"
+    },
+    {
       "id": "3",
-      "title": "Boston Dynamics Atlas Robot Demonstrates Fully Autonomous Warehouse Operations",
-      "summary": "Boston Dynamics showcased its electric Atlas humanoid performing end-to-end warehouse logistics tasks including unloading mixed-SKU pallets, sorting, and shelf stocking without human teleoperation. The system leverages a vision-language-action model trained on millions of real-world manipulation episodes, achieving a 96% grasp success rate on previously unseen objects.",
+      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse and Logistics Deployment",
+      "summary": "Boston Dynamics announced general availability of the fully electric Atlas humanoid robot for warehouse logistics, following a year of pilot programs with major retailers. The robot features improved manipulation dexterity with 22-DOF hands and can operate autonomously for 4-hour shifts handling mixed-SKU palletizing and depalletizing tasks at near-human speed.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
       "category": "Robotics",
@@ -30,8 +30,8 @@
     },
     {
       "id": "4",
-      "title": "Tesla Optimus Gen-3 Enters Pilot Production at Fremont Factory",
-      "summary": "Tesla confirmed that its Optimus Gen-3 humanoid robot has entered limited pilot production, with units being deployed internally at the Fremont and Austin facilities for materials handling and quality inspection. Elon Musk stated the company aims to produce several thousand units in 2027, with external sales targeted for late that year at a projected price point under $25,000.",
+      "title": "Tesla Optimus Gen 3 Enters Limited Factory Deployment with Improved Vision-Language Control",
+      "summary": "Tesla has deployed approximately 1,000 Optimus Gen 3 humanoid robots across its Gigafactories for real production tasks including parts sorting, quality inspection, and material transport. The new generation integrates a vision-language-action model fine-tuned on factory teleoperation data, enabling zero-shot adaptation to novel assembly line configurations.",
       "source": "Reuters",
       "url": "https://www.reuters.com",
       "category": "Robotics",
@@ -39,17 +39,17 @@
     },
     {
       "id": "5",
-      "title": "Anthropic Introduces Constitutional Classifiers to Combat Jailbreaks at Scale",
-      "summary": "Anthropic published research on a new safety architecture called Constitutional Classifiers that reduces successful jailbreak rates on Claude models to under 2% while maintaining helpfulness scores. The technique uses a hierarchy of learned rules that generalize across novel attack vectors, representing a meaningful advance in scalable AI alignment without relying solely on RLHF.",
-      "source": "Anthropic Research Blog",
-      "url": "https://www.anthropic.com",
+      "title": "Anthropic Introduces Constitutional AI Safeguards for Autonomous Agent Systems",
+      "summary": "Anthropic published a new framework for applying constitutional AI principles to long-running autonomous agents, addressing critical safety concerns around goal drift and irreversible actions. The system uses layered oversight with interpretable decision auditing, and early deployments show a 94% reduction in harmful autonomous actions compared to unconstrained baseline agents.",
+      "source": "Wired",
+      "url": "https://www.wired.com",
       "category": "AI",
       "date": "2026-12-03"
     },
     {
       "id": "6",
-      "title": "TSMC Begins Risk Production of 1.4nm A14 Process Node Ahead of Schedule",
-      "summary": "TSMC announced it has commenced risk production on its N1.4 (A14) process node, roughly two months ahead of the original timeline, using gate-all-around nanosheet transistors and backside power delivery. The node promises a 15% speed improvement and 30% power reduction over N2, with volume production expected in late 2027 for leading AI accelerator and mobile SoC customers.",
+      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
+      "summary": "TSMC announced it has started high-volume manufacturing on its A14 (1.4nm-class) process node, approximately one quarter ahead of its original roadmap. The node leverages gate-all-around nanosheet transistors with backside power delivery, offering an 18% speed improvement and 25% power reduction over the N2 node, with AI accelerator chips among the first products to tape out.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
@@ -57,8 +57,8 @@
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Logical Qubit Error Correction Below Threshold",
-      "summary": "Microsoft and Atom Computing jointly demonstrated sustained below-threshold quantum error correction on a 256-logical-qubit neutral-atom system, maintaining coherence for over 100 logical cycles. This milestone represents a critical step toward fault-tolerant quantum computing and validates Microsoft's topological error correction approach on commercially scalable hardware.",
+      "title": "Microsoft and Quantinuum Demonstrate Fault-Tolerant Logical Qubit Operations at Record Fidelity",
+      "summary": "Microsoft and Quantinuum jointly announced a demonstration of below-threshold fault-tolerant operations on logical qubits using a trapped-ion system with real-time error correction. The experiment achieved logical error rates below 10⁻⁶ per gate operation, a milestone that researchers say puts practical quantum advantage for certain chemistry and optimization problems within a 3-5 year horizon.",
       "source": "Nature",
       "url": "https://www.nature.com",
       "category": "Innovation",
@@ -66,12 +66,12 @@
     },
     {
       "id": "8",
-      "title": "EU AI Act Enforcement Begins with First Wave of High-Risk System Audits",
-      "summary": "The European Union formally commenced enforcement of the AI Act's high-risk system provisions, with regulators in Germany, France, and the Netherlands initiating compliance audits of AI systems used in hiring, credit scoring, and law enforcement. Companies face fines of up to 7% of global revenue for non-compliance, and early reports suggest several major vendors have requested deadline extensions for full conformity assessments.",
+      "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
+      "summary": "The European Union's AI Office initiated its first formal compliance audits under the AI Act's provisions for general-purpose AI models, targeting major foundation model providers including OpenAI, Google, and Meta. The audits focus on systemic risk assessments, training data documentation, and downstream deployment monitoring, setting precedents that are expected to shape global AI governance norms.",
       "source": "Financial Times",
       "url": "https://www.ft.com",
       "category": "Innovation",
-      "date": "2026-12-06"
+      "date": "2026-12-08"
     }
   ]
 }
