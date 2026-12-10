@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
-      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring significantly improved chain-of-thought reasoning, native image and audio generation, and a context window exceeding 500K tokens. Benchmarks show substantial gains on PhD-level science questions and complex multi-step coding tasks, narrowing the gap between AI and expert-level human performance in several specialized domains.",
+      "title": "OpenAI Launches GPT-5 with Enhanced Reasoning and Multimodal Capabilities",
+      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring significantly improved chain-of-thought reasoning, native multimodal input/output across text, image, audio, and video, and a reported 3x reduction in hallucination rates on standard benchmarks. The model introduces a new \"deliberative alignment\" architecture that allows it to introspect on its reasoning steps before committing to a response, marking a meaningful step toward more reliable AI systems.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
+      "category": "AI",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Scientific Reasoning Benchmarks",
+      "summary": "DeepMind announced Gemini Ultra 2 in early December, claiming new state-of-the-art results on GPQA Diamond, MATH-500, and a new scientific discovery benchmark called SciArena. The model demonstrates particular strength in multi-step scientific reasoning and was used internally to help propose novel protein-ligand binding configurations, suggesting growing practical utility in drug discovery pipelines.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
+      "category": "AI",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "3",
+      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse Logistics",
+      "summary": "Boston Dynamics began shipping its commercial electric Atlas humanoid robot to select logistics partners in December 2026, targeting warehouse pick-and-pack operations. The robot features improved dexterous manipulation with new multi-fingered hands capable of handling irregularly shaped objects, and operates autonomously for up to 6-hour shifts with a reinforcement-learning-based task planner that adapts to novel warehouse layouts without manual reprogramming.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org",
+      "category": "Robotics",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "4",
+      "title": "Tesla Optimus Gen 3 Enters Limited Production, Demonstrates Assembly Line Tasks",
+      "summary": "Tesla revealed the third-generation Optimus humanoid robot performing real assembly-line tasks at its Austin Gigafactory, including component sorting, quality inspection, and simple mechanical assembly. Elon Musk stated the company plans to deploy several thousand units internally by mid-2027, with the robots relying on a vision-language-action model derived from Tesla's FSD neural network architecture adapted for manipulation.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
+      "category": "Robotics",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "5",
+      "title": "Anthropic Introduces Claude with Persistent Memory and Tool-Use Agents",
+      "summary": "Anthropic rolled out a major update to its Claude model family featuring long-term persistent memory across sessions and a robust agentic tool-use framework allowing Claude to autonomously execute multi-step workflows. The system uses a novel retrieval-augmented memory architecture that maintains a structured knowledge graph per user, enabling personalized context retention while preserving privacy through client-side encryption of memory stores.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com",
       "category": "AI",
       "date": "2026-12-02"
     },
     {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Agentic Benchmarks",
-      "summary": "Google DeepMind released Gemini Ultra 2, which sets new records on agentic task-completion benchmarks including SWE-bench and WebArena. The model introduces a novel architecture combining mixture-of-experts with persistent memory modules, enabling it to maintain coherent multi-session context for complex software engineering and research workflows.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "3",
-      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse and Logistics Deployment",
-      "summary": "Boston Dynamics announced general availability of the fully electric Atlas humanoid robot for warehouse logistics, following a year of pilot programs with major retailers. The robot features improved manipulation dexterity with 22-DOF hands and can operate autonomously for 4-hour shifts handling mixed-SKU palletizing and depalletizing tasks at near-human speed.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
-      "category": "Robotics",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "4",
-      "title": "Tesla Optimus Gen 3 Enters Limited Factory Deployment with Improved Vision-Language Control",
-      "summary": "Tesla has deployed approximately 1,000 Optimus Gen 3 humanoid robots across its Gigafactories for real production tasks including parts sorting, quality inspection, and material transport. The new generation integrates a vision-language-action model fine-tuned on factory teleoperation data, enabling zero-shot adaptation to novel assembly line configurations.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "5",
-      "title": "Anthropic Introduces Constitutional AI Safeguards for Autonomous Agent Systems",
-      "summary": "Anthropic published a new framework for applying constitutional AI principles to long-running autonomous agents, addressing critical safety concerns around goal drift and irreversible actions. The system uses layered oversight with interpretable decision auditing, and early deployments show a 94% reduction in harmful autonomous actions compared to unconstrained baseline agents.",
-      "source": "Wired",
-      "url": "https://www.wired.com",
-      "category": "AI",
-      "date": "2026-12-03"
-    },
-    {
       "id": "6",
       "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC announced it has started high-volume manufacturing on its A14 (1.4nm-class) process node, approximately one quarter ahead of its original roadmap. The node leverages gate-all-around nanosheet transistors with backside power delivery, offering an 18% speed improvement and 25% power reduction over the N2 node, with AI accelerator chips among the first products to tape out.",
+      "summary": "TSMC announced it has commenced high-volume manufacturing on its A14 (1.4nm-class) process node at its Kaohsiung fab, roughly one quarter ahead of the originally projected timeline. The node delivers an estimated 20% performance improvement and 30% power reduction over N2, and is expected to power next-generation AI accelerator chips from Nvidia, AMD, and Apple shipping in late 2027.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-12-01"
+      "date": "2026-12-06"
     },
     {
       "id": "7",
-      "title": "Microsoft and Quantinuum Demonstrate Fault-Tolerant Logical Qubit Operations at Record Fidelity",
-      "summary": "Microsoft and Quantinuum jointly announced a demonstration of below-threshold fault-tolerant operations on logical qubits using a trapped-ion system with real-time error correction. The experiment achieved logical error rates below 10⁻⁶ per gate operation, a milestone that researchers say puts practical quantum advantage for certain chemistry and optimization problems within a 3-5 year horizon.",
-      "source": "Nature",
-      "url": "https://www.nature.com",
-      "category": "Innovation",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "8",
       "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
-      "summary": "The European Union's AI Office initiated its first formal compliance audits under the AI Act's provisions for general-purpose AI models, targeting major foundation model providers including OpenAI, Google, and Meta. The audits focus on systemic risk assessments, training data documentation, and downstream deployment monitoring, setting precedents that are expected to shape global AI governance norms.",
+      "summary": "The European Union's AI Office initiated its first formal compliance audits of major foundation model providers under the EU AI Act's general-purpose AI provisions, which became enforceable in late 2026. Companies including OpenAI, Google, and Meta are being assessed on transparency obligations, systemic risk evaluations, and energy consumption reporting, setting a global precedent for AI regulation enforcement.",
       "source": "Financial Times",
       "url": "https://www.ft.com",
       "category": "Innovation",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
+    },
+    {
+      "id": "8",
+      "title": "Figure AI and BMW Expand Humanoid Robot Deployment Across Three Manufacturing Plants",
+      "summary": "Figure AI announced an expanded partnership with BMW to deploy its Figure 02 humanoid robots across three additional European manufacturing facilities following a successful pilot program. The robots handle tasks including parts transfer, machine tending, and inspection, using a transformer-based visuomotor policy that allows rapid task adaptation with fewer than 50 human demonstrations per new skill.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "category": "Robotics",
+      "date": "2026-12-07"
     }
   ]
 }
