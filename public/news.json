@@ -3,53 +3,53 @@
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
-      "summary": "OpenAI officially released GPT-5, featuring significantly improved long-horizon reasoning, native image and audio generation, and a unified architecture that eliminates the need for separate vision and speech models. Benchmarks show substantial gains on PhD-level science questions and complex multi-step coding tasks, narrowing the gap toward expert-level performance in specialized domains.",
+      "title": "OpenAI Launches GPT-5 with Native Multimodal Reasoning and Extended Context",
+      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant gains on agentic coding benchmarks and complex multi-step planning tasks, narrowing the gap between LLM outputs and expert-level domain reasoning.",
       "source": "The Verge",
       "url": "https://www.theverge.com",
+      "category": "AI",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2",
+      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Scientific Reasoning Benchmarks",
+      "summary": "DeepMind unveiled Gemini Ultra 2, which surpasses previous models on GPQA-Diamond, MATH-500, and a new suite of graduate-level scientific reasoning evaluations. The model integrates a chain-of-thought verification system that substantially reduces hallucination rates in chemistry, physics, and biology domains, making it a credible tool for accelerating research workflows.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com",
       "category": "AI",
       "date": "2026-12-05"
     },
     {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Mathematical Olympiad Problems",
-      "summary": "DeepMind announced Gemini Ultra 2, which scored gold-medal level on the full 2026 International Mathematical Olympiad problem set using a novel chain-of-thought search approach combined with formal verification. The system integrates a Lean 4 proof checker in-the-loop, allowing it to self-correct reasoning steps and providing cryptographic-grade confidence in its solutions.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-12-03"
-    },
-    {
       "id": "3",
-      "title": "Boston Dynamics Unveils Commercial Atlas Electric for Warehouse Logistics",
-      "summary": "Boston Dynamics began shipping the commercial version of its fully electric Atlas humanoid robot, targeting warehouse and logistics customers with autonomous case-picking and palletizing capabilities. The robot features 28 degrees of freedom, onboard LLM-driven task planning, and can operate continuously for 4 hours on a single charge, representing a major step toward general-purpose humanoid deployment at scale.",
+      "title": "Boston Dynamics Introduces Electric Atlas for Automotive Assembly Line Deployment",
+      "summary": "Boston Dynamics announced a commercial partnership with Hyundai to deploy its fully electric Atlas humanoid robot on automotive assembly lines starting Q1 2027. The robots handle heavy payload manipulation up to 25kg with sub-millimeter precision, leveraging reinforcement learning policies trained in simulation and fine-tuned with on-site teleoperation data.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
+      "category": "Robotics",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "4",
+      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Manufacturing",
+      "summary": "Figure AI closed a massive $1.5 billion Series C round led by Microsoft and Bezos Expeditions, valuing the company at over $15 billion. The funding will be used to build a dedicated manufacturing facility in South Carolina capable of producing thousands of Figure 02 humanoid units annually, targeting logistics warehouse and light manufacturing use cases.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com",
       "category": "Robotics",
       "date": "2026-12-08"
     },
     {
-      "id": "4",
-      "title": "Figure and BMW Expand Humanoid Robot Deployment Across Three Additional Manufacturing Plants",
-      "summary": "Figure AI announced the expansion of its Figure 02 humanoid robots into three additional BMW manufacturing plants in Europe following a successful pilot program in Spartanburg, South Carolina. The robots handle complex sub-assembly tasks alongside human workers, with BMW reporting a 23% throughput improvement on targeted production lines and a significantly lower incident rate than traditional industrial automation.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
+      "id": "5",
+      "title": "Anthropic Introduces Claude with Persistent Memory and Tool-Use Agents",
+      "summary": "Anthropic rolled out a major update to Claude featuring persistent cross-session memory and a robust tool-use agent framework that allows the model to autonomously chain API calls, file operations, and web interactions. Early enterprise deployments report up to 40% reductions in multi-step workflow completion times for software engineering and data analysis tasks.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com",
+      "category": "AI",
       "date": "2026-12-10"
     },
     {
-      "id": "5",
-      "title": "Anthropic Introduces 'Constitutional Classifiers' Framework to Reduce Jailbreak Vulnerability",
-      "summary": "Anthropic published a technical report on its Constitutional Classifiers system, a layered defense mechanism that reduced successful jailbreak attacks on Claude to under 2% across red-team evaluations while maintaining helpfulness scores. The approach trains lightweight classifier heads on constitutionally-generated adversarial examples, adding minimal latency and offering a practical blueprint for other labs facing alignment-robustness trade-offs.",
-      "source": "Anthropic Blog",
-      "url": "https://www.anthropic.com/blog",
-      "category": "AI",
-      "date": "2026-12-01"
-    },
-    {
       "id": "6",
-      "title": "TSMC Begins Volume Production of 2nm Process Node with Gate-All-Around Transistors",
-      "summary": "TSMC confirmed volume production of its N2 process node featuring nanosheet gate-all-around (GAA) transistors, delivering approximately 15% speed improvement and 30% power reduction compared to its 3nm node. First customers include Apple and NVIDIA, with the node expected to underpin next-generation AI accelerators and mobile SoCs shipping in early 2027.",
+      "title": "TSMC Begins Volume Production of 2nm GAA Chips Ahead of Schedule",
+      "summary": "TSMC confirmed it has begun high-volume manufacturing of its N2 process node using gate-all-around transistor architecture at its Hsinchu fab, several weeks ahead of original projections. The 2nm node delivers approximately 15% speed improvement and 30% power reduction over N3E, with Apple and NVIDIA among the first customers slated for products in early 2027.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
@@ -58,19 +58,19 @@
     {
       "id": "7",
       "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
-      "summary": "The European AI Office initiated its first formal compliance audits under the EU AI Act's provisions for general-purpose AI models, targeting several major foundation model providers operating in the European market. The audits focus on systemic risk assessments, transparency documentation, and compute reporting thresholds, setting important precedents for how the landmark regulation will be practically enforced.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com",
+      "summary": "The European Union's AI Office initiated its first formal compliance audits under the EU AI Act, targeting major foundation model providers including OpenAI, Google, and Meta. The audits focus on systemic risk assessments, transparency reporting of training data, and energy consumption disclosures — setting a global precedent for binding AI regulation enforcement.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
       "category": "Innovation",
       "date": "2026-12-09"
     },
     {
       "id": "8",
-      "title": "Meta Releases Open-Source Llama 4 with Mixture-of-Experts Architecture and 400B Parameters",
-      "summary": "Meta released Llama 4 under a permissive open-source license, featuring a sparse mixture-of-experts architecture with 400 billion total parameters but only 52 billion active per forward pass, dramatically improving inference efficiency. The model matches or exceeds GPT-4-class performance on major benchmarks while being deployable on a single 8×H100 node, significantly lowering the barrier for enterprise and research adoption.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com",
-      "category": "AI",
+      "title": "Meta Open-Sources Llama 4 with Mixture-of-Experts Architecture and 400B Parameters",
+      "summary": "Meta released Llama 4 under a permissive open license, featuring a sparse mixture-of-experts architecture with 400 billion total parameters but only ~50 billion active per forward pass. The model matches proprietary frontier performance on most standard benchmarks while running efficiently on a single 8×H100 node, dramatically lowering the barrier for enterprise and research self-hosting.",
+      "source": "Wired",
+      "url": "https://www.wired.com",
+      "category": "Innovation",
       "date": "2026-12-11"
     }
   ]
