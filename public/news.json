@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Native Multimodal Reasoning and Extended Context",
-      "summary": "OpenAI officially released GPT-5 in late November 2026, featuring deeply integrated multimodal reasoning across text, image, audio, and video inputs with a context window exceeding 1 million tokens. The model demonstrates significant gains on agentic coding benchmarks and complex multi-step planning tasks, narrowing the gap between LLM outputs and expert-level domain reasoning.",
+      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Enhanced Reasoning and Multimodal Capabilities",
+      "summary": "Google DeepMind released Gemini 2.5 Ultra, its most capable model to date, featuring significantly improved chain-of-thought reasoning, native code execution, and tighter integration with real-time web and tool use. Benchmarks show substantial gains on GPQA and HumanEval, narrowing the gap with OpenAI's o3 on hard math and science tasks. The model is available through Vertex AI and the Gemini API with expanded context windows reaching 2 million tokens.",
       "source": "The Verge",
-      "url": "https://www.theverge.com",
-      "category": "AI",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2",
-      "title": "Google DeepMind's Gemini Ultra 2 Achieves State-of-the-Art on Scientific Reasoning Benchmarks",
-      "summary": "DeepMind unveiled Gemini Ultra 2, which surpasses previous models on GPQA-Diamond, MATH-500, and a new suite of graduate-level scientific reasoning evaluations. The model integrates a chain-of-thought verification system that substantially reduces hallucination rates in chemistry, physics, and biology domains, making it a credible tool for accelerating research workflows.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com",
-      "category": "AI",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "3",
-      "title": "Boston Dynamics Introduces Electric Atlas for Automotive Assembly Line Deployment",
-      "summary": "Boston Dynamics announced a commercial partnership with Hyundai to deploy its fully electric Atlas humanoid robot on automotive assembly lines starting Q1 2027. The robots handle heavy payload manipulation up to 25kg with sub-millimeter precision, leveraging reinforcement learning policies trained in simulation and fine-tuned with on-site teleoperation data.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
-      "category": "Robotics",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "4",
-      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Manufacturing",
-      "summary": "Figure AI closed a massive $1.5 billion Series C round led by Microsoft and Bezos Expeditions, valuing the company at over $15 billion. The funding will be used to build a dedicated manufacturing facility in South Carolina capable of producing thousands of Figure 02 humanoid units annually, targeting logistics warehouse and light manufacturing use cases.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com",
-      "category": "Robotics",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "5",
-      "title": "Anthropic Introduces Claude with Persistent Memory and Tool-Use Agents",
-      "summary": "Anthropic rolled out a major update to Claude featuring persistent cross-session memory and a robust tool-use agent framework that allows the model to autonomously chain API calls, file operations, and web interactions. Early enterprise deployments report up to 40% reductions in multi-step workflow completion times for software engineering and data analysis tasks.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com",
+      "url": "https://www.theverge.com/ai",
       "category": "AI",
       "date": "2026-12-10"
     },
     {
-      "id": "6",
-      "title": "TSMC Begins Volume Production of 2nm GAA Chips Ahead of Schedule",
-      "summary": "TSMC confirmed it has begun high-volume manufacturing of its N2 process node using gate-all-around transistor architecture at its Hsinchu fab, several weeks ahead of original projections. The 2nm node delivers approximately 15% speed improvement and 30% power reduction over N3E, with Apple and NVIDIA among the first customers slated for products in early 2027.",
-      "source": "AnandTech",
-      "url": "https://www.anandtech.com",
-      "category": "Innovation",
-      "date": "2026-12-06"
+      "id": "2",
+      "title": "OpenAI Launches GPT-5 Turbo with Native Agentic Tool Use and Persistent Memory",
+      "summary": "OpenAI began rolling out GPT-5 Turbo, which introduces built-in agentic workflows allowing the model to autonomously plan, execute multi-step tasks, and invoke external tools without custom orchestration. The model features persistent cross-session memory and dramatically reduced hallucination rates. Enterprise customers report 40% faster complex task completion compared to GPT-4o in internal pilot programs.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/ai",
+      "category": "AI",
+      "date": "2026-12-08"
     },
     {
-      "id": "7",
-      "title": "EU AI Act Enforcement Begins with First Compliance Audits of Foundation Model Providers",
-      "summary": "The European Union's AI Office initiated its first formal compliance audits under the EU AI Act, targeting major foundation model providers including OpenAI, Google, and Meta. The audits focus on systemic risk assessments, transparency reporting of training data, and energy consumption disclosures — setting a global precedent for binding AI regulation enforcement.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Innovation",
+      "id": "3",
+      "title": "Boston Dynamics Atlas Now Performs Autonomous Warehouse Operations in Commercial Pilot",
+      "summary": "Boston Dynamics announced its electric Atlas humanoid robot has entered a commercial pilot phase with three major logistics companies, performing autonomous pick-and-place, palletizing, and inventory scanning tasks. The robot leverages an on-device vision-language model for real-time object recognition and manipulation planning without pre-mapped environments. Early metrics show the system operating at roughly 70% of human throughput while maintaining 24/7 uptime.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/robotics",
+      "category": "Robotics",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "4",
+      "title": "Figure AI Raises $1.5B Series C as Its Humanoid Robot Enters BMW Production Lines",
+      "summary": "Figure AI closed a $1.5 billion Series C round at a $15 billion valuation, fueled by the successful deployment of its Figure 02 humanoid robot on BMW assembly lines in Spartanburg, South Carolina. The robots handle sub-assembly tasks including wire harness installation and parts inspection, using foundation models fine-tuned for dexterous manipulation. The funding will support scaling manufacturing capacity to produce 1,000 units per month by mid-2027.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/robotics",
+      "category": "Robotics",
       "date": "2026-12-09"
     },
     {
-      "id": "8",
-      "title": "Meta Open-Sources Llama 4 with Mixture-of-Experts Architecture and 400B Parameters",
-      "summary": "Meta released Llama 4 under a permissive open license, featuring a sparse mixture-of-experts architecture with 400 billion total parameters but only ~50 billion active per forward pass. The model matches proprietary frontier performance on most standard benchmarks while running efficiently on a single 8×H100 node, dramatically lowering the barrier for enterprise and research self-hosting.",
-      "source": "Wired",
-      "url": "https://www.wired.com",
+      "id": "5",
+      "title": "Anthropic Introduces Claude with Real-Time Computer Use for Enterprise Automation",
+      "summary": "Anthropic launched a general-availability release of Claude's computer use capabilities, allowing the model to navigate desktop and web applications autonomously via screenshot understanding and precise UI interaction. Enterprises can now deploy Claude agents that operate legacy software systems, fill forms, and orchestrate cross-application workflows without API integrations. Early adopters in financial services report automating compliance review processes that previously required hours of manual screen navigation.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai",
+      "category": "AI",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "6",
+      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
+      "summary": "TSMC announced it has commenced volume production on its N1.4 (1.4nm-class) process node at its Fab 20 facility in Hsinchu, approximately one quarter ahead of the originally projected timeline. The node delivers an 18% speed improvement and 25% power reduction compared to the N2 node, critical for next-generation AI accelerator chips. Apple and Nvidia are reported to be lead customers, with AI datacenter GPUs expected on the node by Q2 2027.",
+      "source": "AnandTech",
+      "url": "https://www.anandtech.com/semiconductors",
+      "category": "Innovation",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "7",
+      "title": "Microsoft and Atom Computing Demonstrate Logical Qubit Error Correction Below Threshold",
+      "summary": "Microsoft and Atom Computing jointly published results showing sustained below-threshold error correction on 24 logical qubits using their neutral-atom quantum computing architecture. The system maintained logical error rates below 10⁻⁶ per round for over 1,000 consecutive error correction cycles, a critical milestone for practical fault-tolerant quantum computing. The team credits advances in mid-circuit measurement and real-time classical decoding for the breakthrough.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles",
       "category": "Innovation",
       "date": "2026-12-11"
+    },
+    {
+      "id": "8",
+      "title": "EU AI Act Enforcement Begins with First Compliance Audits Targeting Foundation Model Providers",
+      "summary": "The European AI Office initiated its first formal compliance audits under the EU AI Act, targeting six major foundation model providers including OpenAI, Google, and Meta to assess adherence to transparency, safety testing, and energy reporting requirements for general-purpose AI systems. Companies face potential fines of up to 3% of global revenue for non-compliance. The enforcement actions are being closely watched as a bellwether for global AI regulation frameworks.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology",
+      "category": "Innovation",
+      "date": "2026-12-12"
     }
   ]
 }
