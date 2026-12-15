@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "articles": [
     {
       "id": "1",
-      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Enhanced Reasoning and Multimodal Capabilities",
-      "summary": "Google DeepMind released Gemini 2.5 Ultra, its most capable model to date, featuring significantly improved chain-of-thought reasoning, native code execution, and tighter integration with real-time web and tool use. Benchmarks show substantial gains on GPQA and HumanEval, narrowing the gap with OpenAI's o3 on hard math and science tasks. The model is available through Vertex AI and the Gemini API with expanded context windows reaching 2 million tokens.",
+      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
+      "summary": "OpenAI officially released GPT-5, featuring significantly improved long-horizon reasoning, native image and audio generation within a single model, and a vastly expanded context window reaching 1M tokens. The model demonstrates step-change improvements on graduate-level science benchmarks and complex multi-step coding tasks, narrowing the gap between AI assistants and domain experts.",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai",
+      "url": "https://www.theverge.com",
       "category": "AI",
       "date": "2026-12-10"
     },
     {
       "id": "2",
-      "title": "OpenAI Launches GPT-5 Turbo with Native Agentic Tool Use and Persistent Memory",
-      "summary": "OpenAI began rolling out GPT-5 Turbo, which introduces built-in agentic workflows allowing the model to autonomously plan, execute multi-step tasks, and invoke external tools without custom orchestration. The model features persistent cross-session memory and dramatically reduced hallucination rates. Enterprise customers report 40% faster complex task completion compared to GPT-4o in internal pilot programs.",
+      "title": "Google DeepMind's Gemini 2.5 Achieves State-of-the-Art on Agentic Coding and Research Benchmarks",
+      "summary": "DeepMind released Gemini 2.5 Ultra, which tops SWE-Bench Verified and a new multi-step research benchmark requiring tool use across web browsing, code execution, and document analysis. The model integrates natively with Google's cloud infrastructure, signaling a push to make agentic AI workflows production-ready for enterprise engineering teams.",
       "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/ai",
+      "url": "https://www.technologyreview.com",
       "category": "AI",
       "date": "2026-12-08"
     },
     {
       "id": "3",
-      "title": "Boston Dynamics Atlas Now Performs Autonomous Warehouse Operations in Commercial Pilot",
-      "summary": "Boston Dynamics announced its electric Atlas humanoid robot has entered a commercial pilot phase with three major logistics companies, performing autonomous pick-and-place, palletizing, and inventory scanning tasks. The robot leverages an on-device vision-language model for real-time object recognition and manipulation planning without pre-mapped environments. Early metrics show the system operating at roughly 70% of human throughput while maintaining 24/7 uptime.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/robotics",
+      "title": "Figure Robotics Begins Commercial Deployment of Humanoid Workers at BMW Plants",
+      "summary": "Figure AI announced that its Figure 03 humanoid robots have entered paid commercial operation at two BMW manufacturing facilities in South Carolina, performing parts inspection and bin-picking tasks alongside human workers. The deployment marks one of the first revenue-generating humanoid robotics programs at scale, with BMW reporting a measurable reduction in repetitive-strain injuries on affected lines.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com",
       "category": "Robotics",
       "date": "2026-12-11"
     },
     {
       "id": "4",
-      "title": "Figure AI Raises $1.5B Series C as Its Humanoid Robot Enters BMW Production Lines",
-      "summary": "Figure AI closed a $1.5 billion Series C round at a $15 billion valuation, fueled by the successful deployment of its Figure 02 humanoid robot on BMW assembly lines in Spartanburg, South Carolina. The robots handle sub-assembly tasks including wire harness installation and parts inspection, using foundation models fine-tuned for dexterous manipulation. The funding will support scaling manufacturing capacity to produce 1,000 units per month by mid-2027.",
+      "title": "Tesla Optimus Gen 3 Demonstrates Autonomous Household Task Completion in Public Demo",
+      "summary": "Tesla showcased its Optimus Gen 3 humanoid robot performing end-to-end household chores including laundry folding, dishwasher loading, and object retrieval in an unstructured home environment. The robot leverages an on-board vision-language-action model fine-tuned on teleoperation data, representing a significant leap in dexterous manipulation and semantic scene understanding for consumer robotics.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/robotics",
+      "url": "https://www.techcrunch.com",
       "category": "Robotics",
-      "date": "2026-12-09"
+      "date": "2026-12-12"
     },
     {
       "id": "5",
-      "title": "Anthropic Introduces Claude with Real-Time Computer Use for Enterprise Automation",
-      "summary": "Anthropic launched a general-availability release of Claude's computer use capabilities, allowing the model to navigate desktop and web applications autonomously via screenshot understanding and precise UI interaction. Enterprises can now deploy Claude agents that operate legacy software systems, fill forms, and orchestrate cross-application workflows without API integrations. Early adopters in financial services report automating compliance review processes that previously required hours of manual screen navigation.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai",
+      "title": "Anthropic Introduces 'Claude Agents' Framework for Autonomous Multi-Step Workflows",
+      "summary": "Anthropic launched Claude Agents, a production framework allowing Claude models to autonomously plan, execute, and self-correct multi-step workflows involving code execution, file manipulation, and API calls with built-in safety guardrails. The system uses a constitutional AI-inspired oversight loop where a supervisor model audits agent actions in real time, targeting enterprise DevOps and data engineering use cases.",
+      "source": "Wired",
+      "url": "https://www.wired.com",
       "category": "AI",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
       "id": "6",
       "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC announced it has commenced volume production on its N1.4 (1.4nm-class) process node at its Fab 20 facility in Hsinchu, approximately one quarter ahead of the originally projected timeline. The node delivers an 18% speed improvement and 25% power reduction compared to the N2 node, critical for next-generation AI accelerator chips. Apple and Nvidia are reported to be lead customers, with AI datacenter GPUs expected on the node by Q2 2027.",
+      "summary": "TSMC confirmed that its N1.4 process node has entered high-volume manufacturing at its Fab 22 in Kaohsiung, several months ahead of the originally projected timeline. The node delivers approximately 20% performance improvement and 30% power reduction over N2, and will underpin the next generation of AI accelerator chips from major fabless customers including NVIDIA and Apple.",
       "source": "AnandTech",
-      "url": "https://www.anandtech.com/semiconductors",
+      "url": "https://www.anandtech.com",
       "category": "Innovation",
-      "date": "2026-12-07"
+      "date": "2026-12-09"
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Logical Qubit Error Correction Below Threshold",
-      "summary": "Microsoft and Atom Computing jointly published results showing sustained below-threshold error correction on 24 logical qubits using their neutral-atom quantum computing architecture. The system maintained logical error rates below 10⁻⁶ per round for over 1,000 consecutive error correction cycles, a critical milestone for practical fault-tolerant quantum computing. The team credits advances in mid-circuit measurement and real-time classical decoding for the breakthrough.",
+      "title": "Microsoft and Atom Computing Demonstrate Commercially Relevant Logical Qubit Error Rates",
+      "summary": "Microsoft and Atom Computing jointly announced achieving below-threshold logical error rates on a 256-physical-qubit neutral-atom system using Microsoft's topological error correction codes. The result brings fault-tolerant quantum computing closer to practical viability for optimization and materials-science workloads, with Microsoft projecting a 1,000-logical-qubit system by 2028.",
       "source": "Nature",
-      "url": "https://www.nature.com/articles",
+      "url": "https://www.nature.com",
       "category": "Innovation",
-      "date": "2026-12-11"
+      "date": "2026-12-06"
     },
     {
       "id": "8",
-      "title": "EU AI Act Enforcement Begins with First Compliance Audits Targeting Foundation Model Providers",
-      "summary": "The European AI Office initiated its first formal compliance audits under the EU AI Act, targeting six major foundation model providers including OpenAI, Google, and Meta to assess adherence to transparency, safety testing, and energy reporting requirements for general-purpose AI systems. Companies face potential fines of up to 3% of global revenue for non-compliance. The enforcement actions are being closely watched as a bellwether for global AI regulation frameworks.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology",
-      "category": "Innovation",
-      "date": "2026-12-12"
+      "title": "Boston Dynamics and Hyundai Unveil Next-Gen Atlas with Integrated LLM-Based Task Planning",
+      "summary": "Boston Dynamics revealed the latest iteration of its electric Atlas humanoid robot featuring an onboard large language model that enables natural-language task planning and real-time replanning in dynamic warehouse environments. The system can interpret high-level verbal instructions, decompose them into manipulation and locomotion subtasks, and recover from failures autonomously, targeting logistics and automotive assembly applications.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org",
+      "category": "Robotics",
+      "date": "2026-12-14"
     }
   ]
 }
