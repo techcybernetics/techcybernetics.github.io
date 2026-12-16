@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "articles": [
     {
       "id": "1",
-      "title": "OpenAI Launches GPT-5 with Extended Reasoning and Native Multimodal Generation",
-      "summary": "OpenAI officially released GPT-5, featuring significantly improved long-horizon reasoning, native image and audio generation within a single model, and a vastly expanded context window reaching 1M tokens. The model demonstrates step-change improvements on graduate-level science benchmarks and complex multi-step coding tasks, narrowing the gap between AI assistants and domain experts.",
+      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Enhanced Reasoning and Multimodal Capabilities",
+      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring significantly improved chain-of-thought reasoning, native multimodal understanding across text, image, audio, and video, and a 2-million-token context window. The model demonstrates state-of-the-art performance on graduate-level science benchmarks and complex code generation tasks, narrowing the gap with OpenAI's latest offerings.",
       "source": "The Verge",
-      "url": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai",
       "category": "AI",
       "date": "2026-12-10"
     },
     {
       "id": "2",
-      "title": "Google DeepMind's Gemini 2.5 Achieves State-of-the-Art on Agentic Coding and Research Benchmarks",
-      "summary": "DeepMind released Gemini 2.5 Ultra, which tops SWE-Bench Verified and a new multi-step research benchmark requiring tool use across web browsing, code execution, and document analysis. The model integrates natively with Google's cloud infrastructure, signaling a push to make agentic AI workflows production-ready for enterprise engineering teams.",
+      "title": "OpenAI Launches o3-mini and Expands Reasoning Model Family",
+      "summary": "OpenAI rolled out o3-mini, a compact yet powerful reasoning model optimized for STEM tasks, available across all ChatGPT tiers including free users. The model achieves performance comparable to the full o3 on math and coding benchmarks while using significantly fewer compute resources, signaling a push toward efficient inference-time scaling.",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com",
       "category": "AI",
@@ -21,35 +21,35 @@
     },
     {
       "id": "3",
-      "title": "Figure Robotics Begins Commercial Deployment of Humanoid Workers at BMW Plants",
-      "summary": "Figure AI announced that its Figure 03 humanoid robots have entered paid commercial operation at two BMW manufacturing facilities in South Carolina, performing parts inspection and bin-picking tasks alongside human workers. The deployment marks one of the first revenue-generating humanoid robotics programs at scale, with BMW reporting a measurable reduction in repetitive-strain injuries on affected lines.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com",
-      "category": "Robotics",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "4",
-      "title": "Tesla Optimus Gen 3 Demonstrates Autonomous Household Task Completion in Public Demo",
-      "summary": "Tesla showcased its Optimus Gen 3 humanoid robot performing end-to-end household chores including laundry folding, dishwasher loading, and object retrieval in an unstructured home environment. The robot leverages an on-board vision-language-action model fine-tuned on teleoperation data, representing a significant leap in dexterous manipulation and semantic scene understanding for consumer robotics.",
-      "source": "TechCrunch",
-      "url": "https://www.techcrunch.com",
+      "title": "Boston Dynamics Atlas Robot Demonstrates Autonomous Warehouse Operations at Scale",
+      "summary": "Boston Dynamics showcased its electric Atlas humanoid robot performing end-to-end warehouse logistics tasks autonomously, including depalletizing, sorting, and loading operations with minimal human oversight. The demonstration marks a significant milestone in commercial humanoid deployment, with Hyundai facilities now running multi-shift operations using Atlas units alongside human workers.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/robotics",
       "category": "Robotics",
       "date": "2026-12-12"
     },
     {
+      "id": "4",
+      "title": "Figure AI Secures $1.5B Series C, Announces Figure 03 Humanoid with On-Device LLM",
+      "summary": "Figure AI closed a massive $1.5 billion funding round at a $15 billion valuation and unveiled the Figure 03 humanoid robot featuring an on-device large language model for real-time task comprehension and natural language instruction following. The robot demonstrates improved dexterous manipulation with 22-DOF hands capable of handling deformable objects, targeting automotive and logistics verticals for 2027 deployment.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/robotics",
+      "category": "Robotics",
+      "date": "2026-12-14"
+    },
+    {
       "id": "5",
-      "title": "Anthropic Introduces 'Claude Agents' Framework for Autonomous Multi-Step Workflows",
-      "summary": "Anthropic launched Claude Agents, a production framework allowing Claude models to autonomously plan, execute, and self-correct multi-step workflows involving code execution, file manipulation, and API calls with built-in safety guardrails. The system uses a constitutional AI-inspired oversight loop where a supervisor model audits agent actions in real time, targeting enterprise DevOps and data engineering use cases.",
-      "source": "Wired",
-      "url": "https://www.wired.com",
+      "title": "Anthropic Introduces Claude's Computer Use API for Enterprise Workflow Automation",
+      "summary": "Anthropic launched a general-availability enterprise API enabling Claude to autonomously operate desktop applications, navigate web interfaces, and execute multi-step digital workflows. Early adopters report 40-60% reductions in routine back-office processing time, though Anthropic has implemented guardrails requiring human-in-the-loop approval for irreversible actions.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai",
       "category": "AI",
-      "date": "2026-12-13"
+      "date": "2026-12-11"
     },
     {
       "id": "6",
-      "title": "TSMC Begins Volume Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC confirmed that its N1.4 process node has entered high-volume manufacturing at its Fab 22 in Kaohsiung, several months ahead of the originally projected timeline. The node delivers approximately 20% performance improvement and 30% power reduction over N2, and will underpin the next generation of AI accelerator chips from major fabless customers including NVIDIA and Apple.",
+      "title": "TSMC Begins Volume Production of 2nm Process Node, Powering Next-Gen AI Accelerators",
+      "summary": "TSMC announced volume production on its N2 process node using gate-all-around (GAA) transistor architecture, delivering a 15% speed improvement and 30% power reduction over its 3nm node. The first customers include Apple and NVIDIA, with next-generation AI training accelerators expected to leverage N2 for substantially improved performance-per-watt in hyperscale data centers.",
       "source": "AnandTech",
       "url": "https://www.anandtech.com",
       "category": "Innovation",
@@ -57,21 +57,21 @@
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Commercially Relevant Logical Qubit Error Rates",
-      "summary": "Microsoft and Atom Computing jointly announced achieving below-threshold logical error rates on a 256-physical-qubit neutral-atom system using Microsoft's topological error correction codes. The result brings fault-tolerant quantum computing closer to practical viability for optimization and materials-science workloads, with Microsoft projecting a 1,000-logical-qubit system by 2028.",
+      "title": "Microsoft and Atom Computing Demonstrate Reliable Logical Qubit Operations Above Error Correction Threshold",
+      "summary": "Microsoft and Atom Computing jointly announced a breakthrough in fault-tolerant quantum computing, demonstrating sustained logical qubit operations with error rates below the threshold needed for practical quantum error correction using neutral-atom qubits. This milestone moves the industry closer to commercially useful quantum computation, with Microsoft integrating access through Azure Quantum for select research partners.",
       "source": "Nature",
-      "url": "https://www.nature.com",
+      "url": "https://www.nature.com/news",
       "category": "Innovation",
-      "date": "2026-12-06"
+      "date": "2026-12-13"
     },
     {
       "id": "8",
-      "title": "Boston Dynamics and Hyundai Unveil Next-Gen Atlas with Integrated LLM-Based Task Planning",
-      "summary": "Boston Dynamics revealed the latest iteration of its electric Atlas humanoid robot featuring an onboard large language model that enables natural-language task planning and real-time replanning in dynamic warehouse environments. The system can interpret high-level verbal instructions, decompose them into manipulation and locomotion subtasks, and recover from failures autonomously, targeting logistics and automotive assembly applications.",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org",
-      "category": "Robotics",
-      "date": "2026-12-14"
+      "title": "EU AI Act Enforcement Begins with First Compliance Audits Targeting Foundation Model Providers",
+      "summary": "The European Union's AI Office initiated its first formal compliance audits under the AI Act, focusing on general-purpose AI model providers including OpenAI, Google, and Meta regarding transparency obligations, systemic risk assessments, and copyright compliance documentation. The audits signal a new regulatory reality for frontier AI labs operating in Europe, with potential fines up to 3% of global revenue for non-compliance.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology",
+      "category": "Innovation",
+      "date": "2026-12-15"
     }
   ]
 }
