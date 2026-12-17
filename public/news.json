@@ -1,77 +1,77 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "articles": [
     {
       "id": "1",
-      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Native Multimodal Reasoning",
-      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring significantly improved chain-of-thought reasoning across text, image, video, and code modalities in a single unified model. The model demonstrates state-of-the-art performance on competitive programming benchmarks and complex scientific reasoning tasks, narrowing the gap between AI systems and expert-level human problem solving.",
+      "title": "Google DeepMind Unveils Gemini 2.5 Ultra with Native Multimodal Reasoning Across Code, Video, and Scientific Data",
+      "summary": "Google DeepMind released Gemini 2.5 Ultra, featuring significantly improved long-context reasoning up to 2M tokens and native tool-use capabilities that allow the model to autonomously chain API calls. Benchmarks show substantial gains on GPQA and SWE-Bench Verified, positioning it as the top-performing foundation model across coding and scientific reasoning tasks.",
       "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google",
+      "url": "https://deepmind.google/blog",
+      "category": "AI",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "2",
+      "title": "OpenAI Launches o3-mini Globally with Real-Time Agentic Capabilities",
+      "summary": "OpenAI began the broad rollout of o3-mini, its compact reasoning model optimized for agentic workflows, now available through the API with native function-calling and persistent memory across sessions. The model delivers reasoning performance competitive with the original o1 at roughly one-tenth the inference cost, making chain-of-thought agents economically viable at scale for enterprise deployments.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com",
       "category": "AI",
       "date": "2026-12-10"
     },
     {
-      "id": "2",
-      "title": "OpenAI Launches o3-mini and Expands Autonomous Agent APIs",
-      "summary": "OpenAI released o3-mini, a cost-efficient reasoning model optimized for agentic workflows, alongside a new Agents SDK that enables tool use, multi-step planning, and persistent memory in production applications. The release signals a broader industry shift from single-turn chat interfaces toward autonomous AI agents capable of executing complex, multi-step tasks with minimal human oversight.",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/blog",
-      "category": "AI",
-      "date": "2026-12-08"
-    },
-    {
       "id": "3",
-      "title": "Tesla Optimus Gen 3 Begins Limited Deployment in Fremont Factory",
-      "summary": "Tesla has started deploying its third-generation Optimus humanoid robots in limited logistics and parts-sorting roles at its Fremont, California manufacturing facility. The Gen 3 units feature improved dexterous manipulation with 22 degrees of freedom per hand and can operate autonomously for 6-hour shifts, representing a meaningful step toward Tesla's vision of scalable humanoid labor.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology",
-      "category": "Robotics",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "4",
-      "title": "Boston Dynamics and Hyundai Demonstrate Atlas Electric in Automotive Assembly Tasks",
-      "summary": "Boston Dynamics showcased its electric Atlas humanoid robot performing complex automotive assembly tasks at a Hyundai facility in South Korea, including inserting wiring harnesses and manipulating deformable components. The demonstration highlights advances in force-sensitive manipulation and real-time visual servoing that allow humanoid platforms to handle tasks previously considered too delicate for robotic automation.",
+      "title": "Boston Dynamics and Hyundai Demonstrate Atlas Electric Performing Autonomous Automotive Assembly Tasks",
+      "summary": "Boston Dynamics showcased its electric Atlas humanoid robot performing multi-step automotive assembly operations at a Hyundai pilot factory in South Korea, including parts handling, torque fastening, and quality inspection. The system uses a vision-language-action model for task planning and demonstrated 97% task completion rates across a 4-hour shift without human intervention.",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org",
       "category": "Robotics",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "5",
-      "title": "Anthropic Publishes Breakthrough Research on Mechanistic Interpretability of Large Language Models",
-      "summary": "Anthropic researchers published a landmark paper demonstrating scalable methods for mapping internal feature circuits in models with over 100 billion parameters, enabling identification of specific neural pathways responsible for factual recall, deception, and goal-directed planning. The work represents a significant advance in AI safety, offering practical tools for auditing and steering model behavior at the representation level.",
-      "source": "Anthropic Research",
-      "url": "https://www.anthropic.com/research",
-      "category": "AI",
       "date": "2026-12-14"
     },
     {
+      "id": "4",
+      "title": "Figure AI Closes $1.5B Series C, Announces Second-Generation Humanoid with Onboard Foundation Model",
+      "summary": "Figure AI raised $1.5 billion at a reported $15 billion valuation to accelerate production of its Figure 03 humanoid robot, which integrates a custom on-device multimodal foundation model enabling real-time natural language instruction following and adaptive manipulation. The company announced partnerships with Amazon and BMW for warehouse and manufacturing deployments beginning Q2 2027.",
+      "source": "Reuters",
+      "url": "https://reuters.com",
+      "category": "Robotics",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "5",
+      "title": "Anthropic Introduces Claude Opus 4 with Breakthrough Formal Verification and Code Proof Generation",
+      "summary": "Anthropic released Claude Opus 4, highlighting its ability to generate and verify formal mathematical proofs and produce provably correct code for safety-critical systems. The model integrates with proof assistants like Lean 4 and Coq, and early adopters in aerospace and medical device firmware report dramatic reductions in verification cycle times.",
+      "source": "Anthropic Blog",
+      "url": "https://anthropic.com/blog",
+      "category": "AI",
+      "date": "2026-12-16"
+    },
+    {
       "id": "6",
-      "title": "TSMC Begins Risk Production of 1.4nm Process Node Ahead of Schedule",
-      "summary": "TSMC announced it has entered risk production on its A14 (1.4nm-class) process node, approximately one quarter ahead of its original roadmap, using high-NA EUV lithography from ASML. The node promises a 15% speed improvement and 30% power reduction over N2, with volume production targeted for late 2027, ensuring continued transistor scaling for next-generation AI accelerators.",
+      "title": "TSMC Begins Volume Production of A14 2nm Node, Enabling Next-Generation AI Accelerators",
+      "summary": "TSMC confirmed volume production of its N2 (2nm) process technology featuring gate-all-around nanosheet transistors, with initial wafers shipping to Apple, NVIDIA, and AMD. The node delivers a 15% speed improvement and 30% power reduction over N3E, which is expected to significantly boost performance-per-watt for next-generation datacenter AI training and inference chips arriving in mid-2027.",
       "source": "AnandTech",
-      "url": "https://www.anandtech.com",
+      "url": "https://anandtech.com",
       "category": "Innovation",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
       "id": "7",
-      "title": "Microsoft and Atom Computing Demonstrate Logical Qubit Error Correction Below Fault-Tolerance Threshold",
-      "summary": "Microsoft and Atom Computing jointly announced achieving below-threshold error rates on logical qubits using a neutral-atom quantum processor with over 1,100 physical qubits, marking a critical milestone toward fault-tolerant quantum computing. The system sustained error-corrected operations for over 100 logical cycles, bringing commercially relevant quantum advantage in chemistry and optimization problems closer to reality.",
-      "source": "Microsoft Research Blog",
-      "url": "https://www.microsoft.com/en-us/research/blog",
+      "title": "EU AI Act Enforcement Begins: First Wave of Compliance Requirements Take Effect for General-Purpose AI Providers",
+      "summary": "The EU AI Act's provisions for general-purpose AI models officially took effect, requiring providers of foundation models to publish training methodology summaries, conduct adversarial red-teaming, and report serious incidents. Major providers including OpenAI, Google, and Meta have published their first compliance documentation, while industry groups warn that the systemic risk classification criteria remain ambiguous for open-weight models.",
+      "source": "Financial Times",
+      "url": "https://ft.com",
       "category": "Innovation",
       "date": "2026-12-13"
     },
     {
       "id": "8",
-      "title": "Figure AI Raises $1.5B Series C to Scale Humanoid Robot Manufacturing",
-      "summary": "Figure AI closed a $1.5 billion Series C funding round at an $18 billion valuation to build a dedicated humanoid robot manufacturing facility in the southeastern United States, with a target capacity of 10,000 units per year by 2028. The company also announced a deepened partnership with BMW for warehouse and logistics deployments, reflecting growing commercial confidence in general-purpose humanoid robotics.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com",
-      "category": "Robotics",
-      "date": "2026-12-15"
+      "title": "Meta Releases Llama 4 Scout and Maverick Open-Weight Models with Mixture-of-Experts Architecture",
+      "summary": "Meta open-sourced Llama 4 Scout (16 experts, 17B active parameters) and Llama 4 Maverick (128 experts, 40B active parameters), both using a mixture-of-experts architecture that dramatically improves inference efficiency. Maverick matches or exceeds GPT-4o on major benchmarks while running on a single 8×H100 node, representing a significant milestone for open-weight model competitiveness with proprietary frontier systems.",
+      "source": "Meta AI Blog",
+      "url": "https://ai.meta.com/blog",
+      "category": "Innovation",
+      "date": "2026-12-09"
     }
   ]
 }
